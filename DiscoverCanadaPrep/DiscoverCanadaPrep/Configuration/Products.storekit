@@ -1,0 +1,130 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+
+    ]
+  },
+  "identifier" : "B1A7C0E2-0001-4F00-9000-DCPREPSTORE01",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_applicationInternalID" : "0000000000",
+    "_developerTeamID" : "PY5CLUSTQ7",
+    "_failTransactionsEnabled" : false,
+    "_lastSynchronizedDate" : 0,
+    "_locale" : "en_US",
+    "_storefront" : "CAN"
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "B1A7C0E2-1000-4F00-9000-DCPREPGROUP01",
+      "localizations" : [
+
+      ],
+      "name" : "DiscoverCanada Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "4.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "B1A7C0E2-2001-4F00-9000-DCPREPWEEKLY",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Unlimited access — billed weekly. Great for last-minute prep.",
+              "displayName" : "Weekly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.hackerbank.DiscoverCanadaPrep.weekly",
+          "recurringSubscriptionPeriod" : "P1W",
+          "referenceName" : "Weekly",
+          "subscriptionGroupID" : "B1A7C0E2-1000-4F00-9000-DCPREPGROUP01",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "12.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "B1A7C0E2-2002-4F00-9000-DCPREPMONTH",
+          "introductoryOffer" : {
+            "internalID" : "B1A7C0E2-3002-4F00-9000-DCPREPMINTRO",
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P1D"
+          },
+          "localizations" : [
+            {
+              "description" : "Unlimited access — billed monthly. 1-day free trial.",
+              "displayName" : "Monthly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.hackerbank.DiscoverCanadaPrep.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Monthly",
+          "subscriptionGroupID" : "B1A7C0E2-1000-4F00-9000-DCPREPGROUP01",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "34.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "B1A7C0E2-2003-4F00-9000-DCPREPANNUAL",
+          "introductoryOffer" : {
+            "internalID" : "B1A7C0E2-3003-4F00-9000-DCPREPAINTRO",
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P1D"
+          },
+          "localizations" : [
+            {
+              "description" : "Best value — billed yearly. 1-day free trial.",
+              "displayName" : "Annual",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.hackerbank.DiscoverCanadaPrep.annual",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Annual",
+          "subscriptionGroupID" : "B1A7C0E2-1000-4F00-9000-DCPREPGROUP01",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}

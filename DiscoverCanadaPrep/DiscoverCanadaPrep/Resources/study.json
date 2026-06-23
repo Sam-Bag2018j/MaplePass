@@ -1,0 +1,329 @@
+{
+  "chapters": [
+    {
+      "id": "rightsResponsibilities",
+      "title": "Rights & Responsibilities",
+      "subtitle": "What citizenship gives you — and asks of you",
+      "systemImage": "checkmark.shield",
+      "pdfPage": 8,
+      "sections": [
+        {
+          "id": "rr-freedoms",
+          "title": "The 4 fundamental freedoms",
+          "points": [
+            "Conscience and religion",
+            "Thought, belief, opinion and expression — including freedom of the press",
+            "Peaceful assembly",
+            "Association"
+          ],
+          "didYouKnow": "Equality rights and mobility rights are separate Charter rights — not 'fundamental freedoms'. That distinction is a common test trap.",
+          "pdfPage": 8
+        },
+        {
+          "id": "rr-responsibilities",
+          "title": "The 6 responsibilities",
+          "points": [
+            "Obey the law",
+            "Take responsibility for yourself and your family",
+            "Serve on a jury when called",
+            "Vote in elections",
+            "Help others in the community",
+            "Protect and enjoy Canada's heritage and environment"
+          ],
+          "didYouKnow": "Voting is a responsibility, but it is NOT compulsory.",
+          "pdfPage": 9
+        },
+        {
+          "id": "rr-roots",
+          "title": "Where our rights come from",
+          "points": [
+            "Magna Carta (1215) — the 'Great Charter of Freedoms'",
+            "Habeas corpus — the right to challenge unlawful detention",
+            "The Canadian Charter of Rights and Freedoms (1982)",
+            "English common law and the civil code of France"
+          ],
+          "pdfPage": 8
+        }
+      ]
+    },
+    {
+      "id": "whoWeAre",
+      "title": "Who We Are",
+      "subtitle": "Founding peoples, languages and diversity",
+      "systemImage": "person.3",
+      "pdfPage": 10,
+      "sections": [
+        {
+          "id": "ww-founding",
+          "title": "Three founding peoples",
+          "points": [
+            "Aboriginal, French and British",
+            "Aboriginal groups: First Nations, Inuit and Métis",
+            "'Inuit' means 'the people'; the Métis are of mixed ancestry and speak Michif"
+          ],
+          "didYouKnow": "About 65% of Aboriginal people are First Nations, 30% Métis and 4% Inuit.",
+          "pdfPage": 10
+        },
+        {
+          "id": "ww-languages",
+          "title": "Official languages",
+          "points": [
+            "English and French are Canada's official languages",
+            "Most French-speakers live in Quebec; about 1 million live elsewhere",
+            "New Brunswick is the only officially bilingual province"
+          ],
+          "pdfPage": 10
+        },
+        {
+          "id": "ww-diversity",
+          "title": "A diverse society",
+          "points": [
+            "The Acadians are descendants of French colonists (Maritimes, from 1604)",
+            "Most Canadians are Christian; Catholic is the largest single affiliation",
+            "Canada is often called a 'land of immigrants'"
+          ],
+          "pdfPage": 12
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "Canada's History",
+      "subtitle": "Explorers to Confederation and the World Wars",
+      "systemImage": "building.columns",
+      "pdfPage": 14,
+      "sections": [
+        {
+          "id": "h-explorers",
+          "title": "First peoples & explorers",
+          "points": [
+            "Indigenous peoples lived here long before Europeans arrived",
+            "John Cabot mapped the East Coast (1497)",
+            "Jacques Cartier named 'Canada' from the Iroquoian word 'kanata' (village)",
+            "Champlain founded Québec City (1608)"
+          ],
+          "didYouKnow": "Don't confuse Cabot (mapped the coast) with Cartier (named Canada).",
+          "pdfPage": 14
+        },
+        {
+          "id": "h-newfrance",
+          "title": "New France & the British",
+          "points": [
+            "1759 — Britain defeated France at the Plains of Abraham; Wolfe and Montcalm both died",
+            "Quebec Act, 1774 — religious freedom for Catholics; French civil law kept",
+            "United Empire Loyalists fled the American Revolution after 1776"
+          ],
+          "pdfPage": 15
+        },
+        {
+          "id": "h-confederation",
+          "title": "Confederation (1867)",
+          "points": [
+            "The British North America Act created the Dominion of Canada, July 1, 1867",
+            "First four provinces: Ontario, Quebec, Nova Scotia, New Brunswick",
+            "First Prime Minister: Sir John A. Macdonald",
+            "The CPR (last spike 1885) symbolized national unity"
+          ],
+          "didYouKnow": "July 1 was called 'Dominion Day' until it was renamed Canada Day.",
+          "pdfPage": 18
+        },
+        {
+          "id": "h-wars",
+          "title": "Suffrage & the World Wars",
+          "points": [
+            "Manitoba was first to give women the vote (1916); federal vote 1917–1918",
+            "Vimy Ridge (1917) — a defining Canadian victory; April 9 is Vimy Day",
+            "D-Day, June 6, 1944 — Canadians captured Juno Beach"
+          ],
+          "pdfPage": 20
+        }
+      ]
+    },
+    {
+      "id": "modernCanada",
+      "title": "Modern Canada",
+      "subtitle": "Postwar growth, Quebec and the arts",
+      "systemImage": "sparkles",
+      "pdfPage": 24,
+      "sections": [
+        {
+          "id": "m-growth",
+          "title": "A changing society",
+          "points": [
+            "Oil discovered in Alberta (1947) launched the modern energy industry",
+            "Canada helped found the UN, NATO and NORAD",
+            "Universal-style social programs expanded after the war"
+          ],
+          "pdfPage": 24
+        },
+        {
+          "id": "m-quebec",
+          "title": "Canada and Quebec",
+          "points": [
+            "The Quiet Revolution (1960s) modernized Quebec",
+            "Official Languages Act (1969)",
+            "Sovereignty referendums in 1980 and 1995 were both defeated"
+          ],
+          "didYouKnow": "In 2006 the House of Commons recognized that the Québécois form a nation within a united Canada.",
+          "pdfPage": 24
+        }
+      ]
+    },
+    {
+      "id": "government",
+      "title": "How Canadians Govern Themselves",
+      "subtitle": "Monarchy, Parliament and the three branches",
+      "systemImage": "crown",
+      "pdfPage": 28,
+      "sections": [
+        {
+          "id": "g-threefacts",
+          "title": "Three facts about our system",
+          "points": [
+            "Canada is a federal state",
+            "…a parliamentary democracy",
+            "…and a constitutional monarchy"
+          ],
+          "pdfPage": 28
+        },
+        {
+          "id": "g-parliament",
+          "title": "The three parts of Parliament",
+          "points": [
+            "The Sovereign (King)",
+            "The Senate — appointed; senators serve until age 75",
+            "The House of Commons — elected MPs",
+            "A bill must pass both chambers and receive Royal Assent"
+          ],
+          "didYouKnow": "Don't confuse the three PARTS of Parliament with the three BRANCHES of government (executive, legislative, judicial).",
+          "pdfPage": 28
+        },
+        {
+          "id": "g-whoswho",
+          "title": "Who represents the Crown",
+          "points": [
+            "Federally: the Governor General",
+            "In a province: the Lieutenant Governor",
+            "In a territory: the Commissioner",
+            "Head of State = the King; Head of Government = the Prime Minister"
+          ],
+          "pdfPage": 28
+        }
+      ]
+    },
+    {
+      "id": "elections",
+      "title": "Federal Elections",
+      "subtitle": "Voting, ridings and forming government",
+      "systemImage": "checkmark.circle",
+      "pdfPage": 30,
+      "sections": [
+        {
+          "id": "e-vote",
+          "title": "Who can vote",
+          "points": [
+            "A Canadian citizen",
+            "At least 18 years old on election day",
+            "On the voters' list",
+            "The ballot is secret — you mark an X"
+          ],
+          "didYouKnow": "No one — not family, employer or union — may require you to reveal how you voted.",
+          "pdfPage": 30
+        },
+        {
+          "id": "e-government",
+          "title": "Forming the government",
+          "points": [
+            "Elections are on the third Monday of October every four years",
+            "The party with the most seats is usually asked to form government; its leader becomes PM",
+            "Majority = at least half the seats; minority = fewer than half",
+            "The Official Opposition is the party with the second-most seats"
+          ],
+          "pdfPage": 31
+        }
+      ]
+    },
+    {
+      "id": "justice",
+      "title": "The Justice System",
+      "subtitle": "Courts, police and the rule of law",
+      "systemImage": "scalemass",
+      "pdfPage": 36,
+      "sections": [
+        {
+          "id": "j-courts",
+          "title": "Courts & police",
+          "points": [
+            "The Supreme Court of Canada is the highest court",
+            "Everyone is presumed innocent until proven guilty",
+            "The RCMP is the national police; Ontario and Quebec have their own provincial forces",
+            "You may question the police about their service or conduct"
+          ],
+          "pdfPage": 36
+        }
+      ]
+    },
+    {
+      "id": "symbols",
+      "title": "Canadian Symbols",
+      "subtitle": "Flag, anthem, honours and sports",
+      "systemImage": "leaf",
+      "pdfPage": 38,
+      "sections": [
+        {
+          "id": "s-flagsymbols",
+          "title": "Flag & emblems",
+          "points": [
+            "The maple-leaf flag was first raised in 1965; national colours red & white",
+            "The beaver appears on the 5-cent coin",
+            "Motto: 'A Mari Usque Ad Mare' — 'from sea to sea'"
+          ],
+          "pdfPage": 38
+        },
+        {
+          "id": "s-anthems",
+          "title": "Anthems & honours",
+          "points": [
+            "National anthem: 'O Canada' (proclaimed 1980, first sung 1880)",
+            "Royal anthem: 'God Save the King'",
+            "Highest military honour: the Victoria Cross",
+            "Hockey = national winter sport; lacrosse = national summer sport"
+          ],
+          "didYouKnow": "The English and French versions of O Canada have different words — one is not a translation of the other.",
+          "pdfPage": 38
+        }
+      ]
+    },
+    {
+      "id": "economyRegions",
+      "title": "Economy & Regions",
+      "subtitle": "A trading nation and its geography",
+      "systemImage": "map",
+      "pdfPage": 42,
+      "sections": [
+        {
+          "id": "er-economy",
+          "title": "A trading nation",
+          "points": [
+            "The United States is Canada's largest trading partner",
+            "The two share the world's longest undefended border",
+            "Three industry types: service (most jobs), manufacturing, natural resources"
+          ],
+          "pdfPage": 42
+        },
+        {
+          "id": "er-geography",
+          "title": "Geography & capitals",
+          "points": [
+            "Canada is the world's second-largest country; 3 oceans: Pacific, Atlantic, Arctic",
+            "10 provinces and 3 territories; national capital: Ottawa",
+            "5 regions: Atlantic, Central, Prairies, West Coast, North",
+            "More than half of Canadians live in Central Canada (Ontario & Quebec)"
+          ],
+          "didYouKnow": "Ottawa is the capital of Canada — not Toronto (which is Ontario's capital and the largest city).",
+          "pdfPage": 44
+        }
+      ]
+    }
+  ]
+}

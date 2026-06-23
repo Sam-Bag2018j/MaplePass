@@ -1,0 +1,171 @@
+{
+  "mnemonics": [
+    {
+      "title": "Capitals",
+      "items": [
+        { "hook": "Queen Victoria rules British Columbia", "note": "BC → Victoria" },
+        { "hook": "Regina means 'queen' — she reigns over Saskatchewan", "note": "SK → Regina" },
+        { "hook": "Ed strikes oil in Alberta", "note": "AB → Edmonton" },
+        { "hook": "Win a peg in Manitoba", "note": "MB → Winnipeg" },
+        { "hook": "Toronto tops Ontario", "note": "ON → Toronto (Canada's capital is Ottawa!)" },
+        { "hook": "Fred the New Brunswicker", "note": "NB → Fredericton" },
+        { "hook": "Halifax harbour — Nova Scotia's navy", "note": "NS → Halifax" },
+        { "hook": "Charlotte on the little Island", "note": "PEI → Charlottetown" },
+        { "hook": "St. John's sees the sunrise first", "note": "NL → St. John's (most easterly)" },
+        { "hook": "North in order — I, Y, W", "note": "Iqaluit (NU), Yellowknife (NWT), Whitehorse (YT)" }
+      ]
+    },
+    {
+      "title": "Key lists",
+      "items": [
+        { "hook": "A-F-B", "note": "3 founding peoples: Aboriginal, French, British" },
+        { "hook": "FIM", "note": "3 Aboriginal groups: First Nations, Inuit, Métis" },
+        { "hook": "Believe · Express · Assemble · Associate", "note": "The 4 fundamental freedoms" },
+        { "hook": "Obey, Provide, Jury, Vote, Help, Protect", "note": "The 6 responsibilities" },
+        { "hook": "Fed-Par-Con", "note": "Canada is a Federal state, Parliamentary democracy, Constitutional monarchy" },
+        { "hook": "E-L-J", "note": "3 branches: Executive, Legislative, Judicial" },
+        { "hook": "K-S-C", "note": "Parliament: King, Senate, Commons" },
+        { "hook": "C-18-L", "note": "To vote: Citizen, 18+, on the List" },
+        { "hook": "G-L-C = F-P-T", "note": "Governor General (Federal), Lieutenant Governor (Province), Commissioner (Territory)" }
+      ]
+    },
+    {
+      "title": "Dates",
+      "items": [
+        { "hook": "The date is the name", "note": "War of 1812" },
+        { "hook": "Canada is born, July 1", "note": "Confederation 1867" },
+        { "hook": "Back to back", "note": "Vimy Ridge 1917, then the Armistice 1918" },
+        { "hook": "The Constitution comes home", "note": "Charter 1982" },
+        { "hook": "Flag before the Anthem", "note": "Flag 1965, O Canada proclaimed 1980" }
+      ]
+    }
+  ],
+  "confusions": [
+    { "left": "John Cabot — mapped the East Coast (1497)", "right": "Jacques Cartier — named Canada (1530s)" },
+    { "left": "General Wolfe (British, won 1759)", "right": "Marquis de Montcalm (French) — both died at the Plains of Abraham" },
+    { "left": "Upper Canada = Ontario (English, Protestant)", "right": "Lower Canada = Quebec (French, Catholic)" },
+    { "left": "Governor General = represents the King federally", "right": "Lieutenant Governor = province · Commissioner = territory" },
+    { "left": "Head of State = the King", "right": "Head of Government = the Prime Minister" },
+    { "left": "Senate = appointed, serve to age 75", "right": "House of Commons = elected MPs" },
+    { "left": "St. John's = capital of Newfoundland & Labrador", "right": "Saint John = a city in New Brunswick" },
+    { "left": "Ottawa = capital of Canada", "right": "Toronto = capital of Ontario & largest city (NOT the national capital)" },
+    { "left": "Hockey = national winter sport", "right": "Lacrosse = national summer sport (soccer = most players)" },
+    { "left": "Majority government = half or more of the seats", "right": "Minority government = fewer than half" },
+    { "left": "National anthem = 'O Canada' (1980)", "right": "Royal anthem = 'God Save the King'" },
+    { "left": "Ontario & Quebec have their own provincial police", "right": "The RCMP is the provincial police everywhere else" },
+    { "left": "1980 referendum (Quebec)", "right": "1995 referendum (Quebec) — both defeated" }
+  ],
+  "cram1Hour": [
+    "Canada is a federal state + parliamentary democracy + constitutional monarchy.",
+    "Head of State = the King; represented by the Governor General. Head of Government = the Prime Minister.",
+    "3 founding peoples: Aboriginal, French, British. 3 Aboriginal groups: First Nations, Inuit, Métis.",
+    "4 freedoms: religion · expression/press · peaceful assembly · association.",
+    "6 responsibilities: obey law · provide for family · jury · vote · help others · protect heritage.",
+    "Vote if: citizen + 18+ + on the voters' list. The ballot is secret.",
+    "Parliament = King + Senate + House of Commons. Senators are appointed (to age 75); MPs are elected.",
+    "Confederation 1867 (July 1). 1st PM: Sir John A. Macdonald. 1st French-Canadian PM: Laurier.",
+    "War of 1812: the U.S. invaded and failed → Canada stayed independent. 1759 Plains of Abraham: Britain beat France.",
+    "CPR = national unity. Riel = Father of Manitoba. 1st woman MP: Agnes Macphail.",
+    "Vimy Ridge 1917; D-Day June 6, 1944 (Juno Beach). Remembrance Day Nov 11 (poppy).",
+    "Insulin = Banting & Best. Basketball = Naismith. Hockey = winter sport; lacrosse = summer.",
+    "Supreme Court = highest court. RCMP = national police (own forces in ON & QC).",
+    "Flag 1965 · O Canada 1980 · Victoria Cross = highest honour · beaver on the 5¢ coin.",
+    "Largest trading partner = USA. Capital = Ottawa. 10 provinces + 3 territories."
+  ],
+  "last10Minutes": [
+    "King Charles III = Head of State; the GG represents him; the PM = Head of Government.",
+    "Confederation 1867, July 1.",
+    "4 freedoms / 6 responsibilities.",
+    "Vote = citizen + 18 + on the list; secret ballot.",
+    "Parliament = King + Senate + Commons; senators appointed to 75.",
+    "Plains of Abraham 1759 (Britain won); War of 1812 (Canada stayed free).",
+    "Hockey = winter, lacrosse = summer; Victoria Cross = highest honour.",
+    "Supreme Court = highest court; RCMP = national police.",
+    "Capital of Canada = Ottawa; know your province's capital, Premier and MP.",
+    "Remembrance Day = Nov 11; flag 1965; O Canada 1980."
+  ],
+  "examDayChecklist": [
+    "Your Notice to Appear",
+    "Permanent resident card",
+    "Two pieces of ID",
+    "Your passport(s) and travel documents",
+    "Any original documents listed in your notice",
+    "Arrive early and bring your reading glasses if you use them"
+  ],
+  "finalTips": [
+    "You only need 15/20 (75%) — don't panic over one hard question.",
+    "Read each question carefully — watch for 'EXCEPT', 'NOT', and 'all of the above'.",
+    "If a question reflects an outdated fact (e.g. 'the Queen'), pick the most current option (the King).",
+    "Manage your time; you have about 30–45 minutes for 20 questions.",
+    "Trust your preparation — your readiness score and mock results are good predictors."
+  ],
+  "studyTrackerTopics": [
+    "Rights & Responsibilities",
+    "Who We Are (peoples & languages)",
+    "Canada's History — explorers to Confederation",
+    "Canada's History — railway, suffrage, wars",
+    "Modern Canada",
+    "How Canadians Govern Themselves",
+    "Federal Elections & voting",
+    "The Justice System",
+    "Canadian Symbols, anthem & holidays",
+    "Economy & Regions (capitals!)",
+    "Memorized the mnemonics",
+    "Filled in my province's current facts",
+    "Scored 18+/20 on a mock exam"
+  ],
+  "matchSets": [
+    {
+      "title": "Capitals",
+      "pairs": [
+        { "left": "Ontario", "right": "Toronto" },
+        { "left": "Quebec", "right": "Quebec City" },
+        { "left": "British Columbia", "right": "Victoria" },
+        { "left": "Alberta", "right": "Edmonton" },
+        { "left": "Manitoba", "right": "Winnipeg" },
+        { "left": "Nova Scotia", "right": "Halifax" },
+        { "left": "New Brunswick", "right": "Fredericton" },
+        { "left": "Saskatchewan", "right": "Regina" }
+      ]
+    },
+    {
+      "title": "Key dates",
+      "pairs": [
+        { "left": "Confederation", "right": "1867" },
+        { "left": "Charter of Rights", "right": "1982" },
+        { "left": "War with the U.S.", "right": "1812" },
+        { "left": "Battle of Vimy Ridge", "right": "1917" },
+        { "left": "First elected assemblies", "right": "1791" },
+        { "left": "Nunavut created", "right": "1999" },
+        { "left": "Maple-leaf flag", "right": "1965" },
+        { "left": "O Canada made official", "right": "1980" }
+      ]
+    },
+    {
+      "title": "Famous firsts & people",
+      "pairs": [
+        { "left": "First Prime Minister", "right": "Sir John A. Macdonald" },
+        { "left": "First French-Canadian PM", "right": "Sir Wilfrid Laurier" },
+        { "left": "Father of Manitoba", "right": "Louis Riel" },
+        { "left": "Discovered insulin", "right": "Banting & Best" },
+        { "left": "Invented the telephone", "right": "Alexander Graham Bell" },
+        { "left": "First responsible government", "right": "La Fontaine" },
+        { "left": "WWI Canadian commander", "right": "Sir Arthur Currie" },
+        { "left": "Invented basketball", "right": "James Naismith" }
+      ]
+    },
+    {
+      "title": "Symbols & key facts",
+      "pairs": [
+        { "left": "National winter sport", "right": "Hockey" },
+        { "left": "National summer sport", "right": "Lacrosse" },
+        { "left": "Official animal", "right": "Beaver" },
+        { "left": "Highest bravery honour", "right": "Victoria Cross" },
+        { "left": "National anthem", "right": "O Canada" },
+        { "left": "Capital of Canada", "right": "Ottawa" },
+        { "left": "Largest trading partner", "right": "United States" },
+        { "left": "Highest court", "right": "Supreme Court" }
+      ]
+    }
+  ]
+}

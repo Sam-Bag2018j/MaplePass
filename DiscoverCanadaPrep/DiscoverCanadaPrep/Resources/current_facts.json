@@ -1,0 +1,266 @@
+{
+  "updatedAt": "2026-06-21",
+  "facts": [
+    {
+      "effectiveDate": "2022-09-08",
+      "question": {
+        "id": "current-monarch-001",
+        "category": "government",
+        "type": "multipleChoice",
+        "isTimeSensitive": true,
+        "prompt": "Who is Canada's Head of State?",
+        "options": [
+          "King Charles III",
+          "The Prime Minister",
+          "The Governor General",
+          "The Chief Justice"
+        ],
+        "correctIndex": 0,
+        "explanation": "Canada's Head of State is the Sovereign — King Charles III — represented in Canada by the Governor General.",
+        "context": "Canada is a constitutional monarchy. The King is a symbol of sovereignty and a guardian of constitutional freedoms; the Prime Minister runs the government.",
+        "source": {
+          "chapter": "How Canadians Govern Themselves",
+          "pdfPage": 28
+        },
+        "difficulty": "easy",
+        "tags": [
+          "monarch",
+          "current-facts"
+        ]
+      }
+    },
+    {
+      "effectiveDate": "2025-03-14",
+      "question": {
+        "id": "current-pm-001",
+        "category": "government",
+        "type": "multipleChoice",
+        "isTimeSensitive": true,
+        "prompt": "Who is the current Prime Minister of Canada?",
+        "options": [
+          "Mark Carney",
+          "Justin Trudeau",
+          "Pierre Poilievre",
+          "Doug Ford"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mark Carney (Liberal Party) is the Prime Minister and Head of Government.",
+        "context": "The Prime Minister is the leader of the party with the most seats in the House of Commons and directs the governing of the country.",
+        "source": {
+          "chapter": "How Canadians Govern Themselves",
+          "pdfPage": 28
+        },
+        "difficulty": "easy",
+        "tags": [
+          "pm",
+          "current-facts"
+        ]
+      }
+    },
+    {
+      "effectiveDate": "2026-06-08",
+      "question": {
+        "id": "current-gg-001",
+        "category": "government",
+        "type": "multipleChoice",
+        "isTimeSensitive": true,
+        "prompt": "Who is the Governor General of Canada?",
+        "options": [
+          "Louise Arbour",
+          "Mary Simon",
+          "David Johnston",
+          "Julie Payette"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Governor General represents the King (the Sovereign) in Canada.",
+        "context": "The Governor General is appointed by the Sovereign on the advice of the Prime Minister, usually for about five years.",
+        "source": {
+          "chapter": "How Canadians Govern Themselves",
+          "pdfPage": 28
+        },
+        "difficulty": "easy",
+        "tags": [
+          "gg",
+          "current-facts"
+        ]
+      }
+    },
+    {
+      "effectiveDate": "2025-03-14",
+      "question": {
+        "id": "current-ruling-party-001",
+        "category": "elections",
+        "type": "multipleChoice",
+        "isTimeSensitive": true,
+        "prompt": "Which political party is currently in power federally?",
+        "options": [
+          "Liberal Party",
+          "Conservative Party",
+          "New Democratic Party",
+          "Bloc Québécois"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Liberal Party currently forms the federal government.",
+        "context": "After a federal election, the party with the most seats is invited by the Governor General to form the government.",
+        "source": {
+          "chapter": "Federal Elections",
+          "pdfPage": 31
+        },
+        "difficulty": "medium",
+        "tags": [
+          "party",
+          "current-facts"
+        ]
+      }
+    },
+    {
+      "effectiveDate": "2025-04-29",
+      "question": {
+        "id": "current-opposition-001",
+        "category": "elections",
+        "type": "multipleChoice",
+        "isTimeSensitive": true,
+        "prompt": "Which party is the Official Opposition in the House of Commons?",
+        "options": [
+          "Conservative Party",
+          "New Democratic Party",
+          "Liberal Party",
+          "Green Party"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Conservative Party is currently the Official Opposition.",
+        "context": "The Official Opposition — His Majesty's Loyal Opposition — is the party with the second-most seats and holds the government to account.",
+        "source": {
+          "chapter": "Federal Elections",
+          "pdfPage": 31
+        },
+        "difficulty": "medium",
+        "tags": [
+          "opposition",
+          "current-facts"
+        ]
+      }
+    },
+    {
+      "effectiveDate": "2018-06-29",
+      "question": {
+        "id": "on-premier-001",
+        "category": "government",
+        "type": "multipleChoice",
+        "isTimeSensitive": true,
+        "provinceTag": "on",
+        "prompt": "Who is the Premier of Ontario?",
+        "options": [
+          "Doug Ford",
+          "Kathleen Wynne",
+          "Marit Stiles",
+          "Olivia Chow"
+        ],
+        "correctIndex": 0,
+        "explanation": "Doug Ford (Progressive Conservative) is the Premier of Ontario.",
+        "context": "A Premier is the head of government of a province — the provincial equivalent of the Prime Minister.",
+        "source": {
+          "chapter": "How Canadians Govern Themselves",
+          "pdfPage": 28
+        },
+        "difficulty": "medium",
+        "tags": [
+          "premier",
+          "ontario",
+          "current-facts"
+        ]
+      }
+    },
+    {
+      "effectiveDate": "2023-11-14",
+      "question": {
+        "id": "on-lg-001",
+        "category": "government",
+        "type": "multipleChoice",
+        "isTimeSensitive": true,
+        "provinceTag": "on",
+        "prompt": "Who is the Lieutenant Governor of Ontario?",
+        "options": [
+          "Edith Dumont",
+          "Elizabeth Dowdeswell",
+          "David Onley",
+          "James Bartleman"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Lieutenant Governor represents the King (the Sovereign) in Ontario.",
+        "context": "Each province has a Lieutenant Governor who carries out the Crown's role provincially, as the Governor General does federally.",
+        "source": {
+          "chapter": "How Canadians Govern Themselves",
+          "pdfPage": 28
+        },
+        "difficulty": "medium",
+        "tags": [
+          "lieutenant-governor",
+          "ontario",
+          "current-facts"
+        ]
+      }
+    },
+    {
+      "effectiveDate": "2023-02-04",
+      "question": {
+        "id": "on-opposition-leader-001",
+        "category": "elections",
+        "type": "multipleChoice",
+        "isTimeSensitive": true,
+        "provinceTag": "on",
+        "prompt": "Who is the Leader of the Opposition in Ontario?",
+        "options": [
+          "Marit Stiles",
+          "Bonnie Crombie",
+          "Doug Ford",
+          "Andrea Horwath"
+        ],
+        "correctIndex": 0,
+        "explanation": "Marit Stiles leads the Ontario NDP, the Official Opposition at Queen's Park.",
+        "context": "The provincial Opposition holds the governing party to account in the provincial legislature.",
+        "source": {
+          "chapter": "Federal Elections",
+          "pdfPage": 34
+        },
+        "difficulty": "medium",
+        "tags": [
+          "opposition",
+          "ontario",
+          "current-facts"
+        ]
+      }
+    },
+    {
+      "effectiveDate": "2023-07-12",
+      "question": {
+        "id": "on-mayor-toronto-001",
+        "category": "government",
+        "type": "multipleChoice",
+        "isTimeSensitive": true,
+        "provinceTag": "on",
+        "prompt": "Who is the Mayor of Toronto?",
+        "options": [
+          "Olivia Chow",
+          "John Tory",
+          "Doug Ford",
+          "Rob Ford"
+        ],
+        "correctIndex": 0,
+        "explanation": "Olivia Chow is the Mayor of Toronto, head of the city's municipal government.",
+        "context": "A mayor leads a municipal (local) government, which handles services like transit, water, snow removal and policing.",
+        "source": {
+          "chapter": "How Canadians Govern Themselves",
+          "pdfPage": 33
+        },
+        "difficulty": "medium",
+        "tags": [
+          "mayor",
+          "toronto",
+          "ontario",
+          "current-facts"
+        ]
+      }
+    }
+  ]
+}

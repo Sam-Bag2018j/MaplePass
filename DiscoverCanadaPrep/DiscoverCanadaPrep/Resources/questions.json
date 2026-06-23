@@ -1,0 +1,4647 @@
+{
+  "version": 10,
+  "questions": [
+    {
+      "id": "rights-fundamental-freedoms-001",
+      "category": "rightsResponsibilities",
+      "type": "multipleChoice",
+      "prompt": "Which of the following is one of the four fundamental freedoms in the Canadian Charter of Rights and Freedoms?",
+      "options": [
+        "Freedom of conscience and religion",
+        "Freedom to own property",
+        "Freedom from taxation",
+        "Freedom to vote at any age"
+      ],
+      "correctIndex": 0,
+      "explanation": "The four fundamental freedoms are: conscience and religion; thought, belief, opinion and expression (incl. press); peaceful assembly; and association.",
+      "source": {
+        "chapter": "Rights & Responsibilities",
+        "section": "Fundamental freedoms",
+        "inAppSectionID": "rights-freedoms",
+        "pdfPage": 8
+      },
+      "difficulty": "easy",
+      "tags": [
+        "charter",
+        "freedoms"
+      ],
+      "context": "The four fundamental freedoms: (1) conscience & religion; (2) thought, belief, opinion & expression (incl. the press); (3) peaceful assembly; (4) association. 'Equality rights' and 'mobility rights' are separate Charter rights — not fundamental freedoms."
+    },
+    {
+      "id": "rights-responsibilities-001",
+      "category": "rightsResponsibilities",
+      "type": "multipleChoice",
+      "prompt": "Which is a responsibility of citizenship?",
+      "options": [
+        "Serving on a jury",
+        "Owning a home",
+        "Speaking both official languages",
+        "Joining a political party"
+      ],
+      "correctIndex": 0,
+      "explanation": "Responsibilities include obeying the law, taking responsibility for yourself and your family, serving on a jury, voting, helping others, and protecting Canada's heritage and environment.",
+      "source": {
+        "chapter": "Rights & Responsibilities",
+        "section": "Responsibilities",
+        "inAppSectionID": "rights-responsibilities",
+        "pdfPage": 9
+      },
+      "difficulty": "easy",
+      "tags": [
+        "responsibilities"
+      ],
+      "context": "Responsibilities of citizenship: obey the law; take care of yourself and your family; serve on a jury; vote; help others in the community; and protect Canada's heritage and environment. (Rights are different from responsibilities.)"
+    },
+    {
+      "id": "whoweare-founding-peoples-001",
+      "category": "whoWeAre",
+      "type": "multipleChoice",
+      "prompt": "Who are the three founding peoples of Canada?",
+      "options": [
+        "Aboriginal, French and British",
+        "English, French and Irish",
+        "Inuit, Métis and French",
+        "British, German and Aboriginal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Canada's three founding peoples are Aboriginal, French and British.",
+      "source": {
+        "chapter": "Who We Are",
+        "section": "Founding peoples",
+        "inAppSectionID": "who-founding",
+        "pdfPage": 10
+      },
+      "difficulty": "easy",
+      "tags": [
+        "founding-peoples"
+      ],
+      "context": "Canada's three founding peoples are Aboriginal, French and British. The three Aboriginal groups are First Nations, Inuit and Métis."
+    },
+    {
+      "id": "whoweare-inuit-001",
+      "category": "whoWeAre",
+      "type": "multipleChoice",
+      "prompt": "What does the word “Inuit” mean?",
+      "options": [
+        "The people",
+        "The North",
+        "Our land",
+        "Hunters"
+      ],
+      "correctIndex": 0,
+      "explanation": "“Inuit” means “the people” in the Inuktitut language.",
+      "source": {
+        "chapter": "Who We Are",
+        "section": "Aboriginal peoples",
+        "inAppSectionID": "who-aboriginal",
+        "pdfPage": 10
+      },
+      "difficulty": "medium",
+      "tags": [
+        "aboriginal"
+      ],
+      "context": "'Inuit' means 'the people' in Inuktitut; they live mainly in the Arctic. Don't confuse them with the Métis (mixed ancestry, mostly the Prairies) or First Nations."
+    },
+    {
+      "id": "history-name-canada-001",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "Where does the name “Canada” come from?",
+      "options": [
+        "“Kanata”, the Huron-Iroquois word for village",
+        "A French word meaning “joining”",
+        "An Inuit word for country",
+        "A Métis word for rivers"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jacques Cartier heard the Iroquoian word “kanata” (village) and the name Canada came into use.",
+      "source": {
+        "chapter": "Canada's History",
+        "section": "First Europeans",
+        "inAppSectionID": "history-explorers",
+        "pdfPage": 14
+      },
+      "difficulty": "easy",
+      "tags": [
+        "cartier",
+        "name"
+      ],
+      "context": "Jacques Cartier (1530s) heard the Iroquoian word 'kanata' (village). Don't confuse Cartier (named Canada) with John Cabot (first mapped the East Coast, 1497)."
+    },
+    {
+      "id": "history-plains-abraham-001",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "What happened at the Battle of the Plains of Abraham (1759)?",
+      "options": [
+        "The British defeated the French, ending France's empire in America",
+        "The French defeated the British",
+        "The Americans invaded Quebec",
+        "The fur traders won trading rights"
+      ],
+      "correctIndex": 0,
+      "explanation": "In 1759 the British defeated the French at Québec City, marking the end of France's empire in America. Both commanders, Wolfe and Montcalm, died.",
+      "source": {
+        "chapter": "Canada's History",
+        "section": "Struggle for a continent",
+        "inAppSectionID": "history-newfrance",
+        "pdfPage": 15
+      },
+      "difficulty": "medium",
+      "tags": [
+        "new-france",
+        "1759"
+      ],
+      "context": "In 1759 the British defeated the French; both commanders — Wolfe (British) and Montcalm (French) — died. It ended France's empire in America."
+    },
+    {
+      "id": "history-confederation-001",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "In what year was Confederation?",
+      "options": [
+        "1867",
+        "1812",
+        "1905",
+        "1982"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Dominion of Canada was created on July 1, 1867 by the British North America Act.",
+      "source": {
+        "chapter": "Canada's History",
+        "section": "Confederation",
+        "inAppSectionID": "history-confederation",
+        "pdfPage": 18
+      },
+      "difficulty": "easy",
+      "tags": [
+        "confederation",
+        "1867"
+      ],
+      "context": "Confederation: July 1, 1867 (British North America Act). First PM: Sir John A. Macdonald. The original four provinces were Ontario, Quebec, Nova Scotia and New Brunswick."
+    },
+    {
+      "id": "modern-quiet-revolution-001",
+      "category": "modernCanada",
+      "type": "multipleChoice",
+      "prompt": "What was the period of rapid change in Quebec in the 1960s called?",
+      "options": [
+        "The Quiet Revolution",
+        "The Revolution",
+        "La Francophonie",
+        "The West Movement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Quebec's era of rapid change in the 1960s is known as the Quiet Revolution.",
+      "source": {
+        "chapter": "Modern Canada",
+        "section": "Canada and Quebec",
+        "inAppSectionID": "modern-quebec",
+        "pdfPage": 24
+      },
+      "difficulty": "medium",
+      "tags": [
+        "quebec"
+      ],
+      "context": "The Quiet Revolution (1960s) rapidly modernized Quebec and fuelled the sovereignty movement (Quebec referendums in 1980 and 1995, both defeated)."
+    },
+    {
+      "id": "gov-parliament-parts-001",
+      "category": "government",
+      "type": "multipleChoice",
+      "prompt": "What are the three parts of Parliament?",
+      "options": [
+        "The Sovereign, the Senate, and the House of Commons",
+        "The Prime Minister, the Cabinet, and the Senate",
+        "The Governor General, the Supreme Court, and the House of Commons",
+        "The provinces, the territories, and the federal government"
+      ],
+      "correctIndex": 0,
+      "explanation": "Parliament is made up of the Sovereign (King), the Senate, and the House of Commons. A bill must pass both chambers and receive Royal Assent.",
+      "source": {
+        "chapter": "How Canadians Govern Themselves",
+        "section": "The three parts of Parliament",
+        "inAppSectionID": "gov-parliament",
+        "pdfPage": 28
+      },
+      "difficulty": "easy",
+      "tags": [
+        "parliament"
+      ],
+      "context": "Parliament = the Sovereign (King) + the Senate + the House of Commons. Don't confuse the three PARTS of Parliament with the three BRANCHES of government (executive, legislative, judicial)."
+    },
+    {
+      "id": "gov-constitutional-monarchy-001",
+      "category": "government",
+      "type": "multipleChoice",
+      "prompt": "What does it mean that Canada is a constitutional monarchy?",
+      "options": [
+        "Canada's Head of State is a hereditary Sovereign who reigns according to the Constitution",
+        "The Sovereign makes Canada's laws",
+        "The Sovereign approves all bills personally",
+        "The Prime Minister is the Head of State"
+      ],
+      "correctIndex": 0,
+      "explanation": "In a constitutional monarchy, the Head of State is a hereditary Sovereign (King or Queen) who reigns in accordance with the Constitution.",
+      "source": {
+        "chapter": "How Canadians Govern Themselves",
+        "section": "Constitutional monarchy",
+        "inAppSectionID": "gov-monarchy",
+        "pdfPage": 28
+      },
+      "difficulty": "medium",
+      "tags": [
+        "monarchy"
+      ],
+      "context": "Head of State = the King, represented by the Governor General. Head of Government = the Prime Minister. Canada is also a parliamentary democracy and a federal state."
+    },
+    {
+      "id": "elections-who-can-vote-001",
+      "category": "elections",
+      "type": "multipleChoice",
+      "prompt": "Who has the right to vote in a federal election?",
+      "options": [
+        "A Canadian citizen, 18 or older, on the voters' list",
+        "Any resident of Canada",
+        "A permanent resident over 18",
+        "A citizen over 25 in the Canadian Forces"
+      ],
+      "correctIndex": 0,
+      "explanation": "To vote you must be a Canadian citizen, at least 18 on voting day, and on the voters' list.",
+      "source": {
+        "chapter": "Federal Elections",
+        "section": "Who can vote",
+        "inAppSectionID": "elections-vote",
+        "pdfPage": 30
+      },
+      "difficulty": "easy",
+      "tags": [
+        "voting"
+      ],
+      "context": "To vote you must be (1) a Canadian citizen, (2) at least 18 on election day, and (3) on the voters' list. Voting is a responsibility, but it is not compulsory."
+    },
+    {
+      "id": "elections-secret-ballot-001",
+      "category": "elections",
+      "type": "trueFalse",
+      "prompt": "If asked, you must tell people how you voted in a federal election.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "explanation": "False — the ballot is secret. No one (not family, employer, or union) may require you to reveal your vote.",
+      "source": {
+        "chapter": "Federal Elections",
+        "section": "Secret ballot",
+        "inAppSectionID": "elections-secret",
+        "pdfPage": 30
+      },
+      "difficulty": "easy",
+      "tags": [
+        "voting",
+        "secret-ballot"
+      ],
+      "context": "The ballot is secret — no one (not family, employer or union) may require you to reveal your vote. You mark an X beside your chosen candidate."
+    },
+    {
+      "id": "justice-supreme-court-001",
+      "category": "justice",
+      "type": "multipleChoice",
+      "prompt": "What is the highest court in Canada?",
+      "options": [
+        "The Supreme Court of Canada",
+        "The Federal Court",
+        "The Court of King's Bench",
+        "The Provincial Court"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Supreme Court of Canada is the country's highest court.",
+      "source": {
+        "chapter": "The Justice System",
+        "section": "Courts",
+        "inAppSectionID": "justice-courts",
+        "pdfPage": 36
+      },
+      "difficulty": "easy",
+      "tags": [
+        "courts"
+      ],
+      "context": "The Supreme Court of Canada is the final court of appeal; the Federal Court handles matters involving the federal government. Canadian justice rests on the presumption of innocence."
+    },
+    {
+      "id": "symbols-anthem-001",
+      "category": "symbols",
+      "type": "multipleChoice",
+      "prompt": "What is Canada's national anthem?",
+      "options": [
+        "O Canada",
+        "God Save the King",
+        "The Maple Leaf Forever",
+        "A Mari Usque Ad Mare"
+      ],
+      "correctIndex": 0,
+      "explanation": "“O Canada” was proclaimed the national anthem in 1980 (first sung in 1880). “God Save the King” is the royal anthem.",
+      "source": {
+        "chapter": "Canadian Symbols",
+        "section": "Anthems",
+        "inAppSectionID": "symbols-anthem",
+        "pdfPage": 38
+      },
+      "difficulty": "easy",
+      "tags": [
+        "anthem"
+      ],
+      "context": "'O Canada' became the national anthem in 1980 (first sung 1880). The ROYAL anthem is 'God Save the King' — don't confuse the two. The English and French versions of O Canada have different words."
+    },
+    {
+      "id": "symbols-victoria-cross-001",
+      "category": "symbols",
+      "type": "multipleChoice",
+      "prompt": "What is the highest military honour a Canadian can receive?",
+      "options": [
+        "The Victoria Cross",
+        "The Order of Canada",
+        "The Order of Merit",
+        "The Cross of Valour"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Victoria Cross (V.C.) is the highest honour, for the most conspicuous bravery in the presence of the enemy.",
+      "source": {
+        "chapter": "Canadian Symbols",
+        "section": "Honours",
+        "inAppSectionID": "symbols-honours",
+        "pdfPage": 40
+      },
+      "difficulty": "medium",
+      "tags": [
+        "honours"
+      ],
+      "context": "The Victoria Cross is the highest military honour (for bravery in the presence of the enemy). The Order of Canada (1967) is the broader civilian honours system."
+    },
+    {
+      "id": "economy-trading-partner-001",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "What country is Canada's largest trading partner?",
+      "options": [
+        "The United States",
+        "China",
+        "Mexico",
+        "The United Kingdom"
+      ],
+      "correctIndex": 0,
+      "explanation": "The United States is Canada's largest trading partner; over three-quarters of Canadian exports go to the U.S.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "section": "A trading nation",
+        "inAppSectionID": "economy-trade",
+        "pdfPage": 42
+      },
+      "difficulty": "easy",
+      "tags": [
+        "economy",
+        "trade"
+      ],
+      "context": "The U.S. is Canada's largest trading partner — over three-quarters of exports go there — and the two share the world's longest undefended border."
+    },
+    {
+      "id": "economy-capital-canada-001",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "What is the capital city of Canada?",
+      "options": [
+        "Ottawa",
+        "Toronto",
+        "Montreal",
+        "Vancouver"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ottawa, on the Ottawa River, is the capital of Canada (chosen by Queen Victoria in 1857).",
+      "source": {
+        "chapter": "Economy & Regions",
+        "section": "The national capital",
+        "inAppSectionID": "economy-capital",
+        "pdfPage": 44
+      },
+      "difficulty": "easy",
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "Ottawa (on the Ottawa River) is Canada's capital, chosen by Queen Victoria in 1857. Don't confuse it with Toronto (Ontario's capital) or Montreal."
+    },
+    {
+      "id": "economy-capital-on-001",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "What is the capital of Ontario?",
+      "options": [
+        "Toronto",
+        "Ottawa",
+        "Hamilton",
+        "London"
+      ],
+      "correctIndex": 0,
+      "explanation": "Toronto is the capital of Ontario (and Canada's largest city). Ottawa is the capital of Canada.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "section": "Provinces & capitals",
+        "inAppSectionID": "economy-regions",
+        "pdfPage": 44
+      },
+      "difficulty": "easy",
+      "provinceTag": "on",
+      "tags": [
+        "capital",
+        "ontario"
+      ],
+      "context": "Toronto is the capital of Ontario AND Canada's largest city — but the capital of Canada is Ottawa. This is a classic mix-up."
+    },
+    {
+      "id": "history-vimy-001",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "Why is the Battle of Vimy Ridge important?",
+      "options": [
+        "The Canadian Corps secured its reputation for valour and bravery",
+        "It ended the Second World War",
+        "It was fought in northern Spain",
+        "It led to Confederation"
+      ],
+      "correctIndex": 0,
+      "explanation": "At Vimy Ridge (April 1917) the Canadian Corps won a defining victory, securing its reputation for valour. April 9 is Vimy Day.",
+      "source": {
+        "chapter": "Canada's History",
+        "section": "The First World War",
+        "inAppSectionID": "history-ww1",
+        "pdfPage": 20
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ww1",
+        "vimy"
+      ],
+      "context": "At Vimy Ridge (April 9, 1917) the Canadian Corps won a defining First World War victory, marked as Vimy Day. Canada's WWI commander was Sir Arthur Currie."
+    },
+    {
+      "id": "current-monarch-001",
+      "category": "government",
+      "type": "multipleChoice",
+      "prompt": "Who is Canada's Head of State?",
+      "options": [
+        "King Charles III",
+        "The Prime Minister",
+        "The Governor General",
+        "The Chief Justice"
+      ],
+      "correctIndex": 0,
+      "explanation": "Canada's Head of State is the Sovereign — King Charles III — represented in Canada by the Governor General.",
+      "source": {
+        "chapter": "How Canadians Govern Themselves",
+        "pdfPage": 28
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": true,
+      "tags": [
+        "monarch",
+        "current-facts"
+      ],
+      "context": "Canada is a constitutional monarchy. The King is a symbol of sovereignty and a guardian of constitutional freedoms; he does not run the government — the Prime Minister does. Current office-holders can change — verify the latest near your test date (the app refreshes these automatically)."
+    },
+    {
+      "id": "current-pm-001",
+      "category": "government",
+      "type": "multipleChoice",
+      "prompt": "Who is the current Prime Minister of Canada?",
+      "options": [
+        "Mark Carney",
+        "Justin Trudeau",
+        "Pierre Poilievre",
+        "Doug Ford"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mark Carney (Liberal Party) is the Prime Minister and Head of Government.",
+      "source": {
+        "chapter": "How Canadians Govern Themselves",
+        "pdfPage": 28
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": true,
+      "tags": [
+        "pm",
+        "current-facts"
+      ],
+      "context": "The Prime Minister is the leader of the party with the most seats in the House of Commons and directs the governing of the country. Current office-holders can change — verify the latest near your test date (the app refreshes these automatically)."
+    },
+    {
+      "id": "current-gg-001",
+      "category": "government",
+      "type": "multipleChoice",
+      "prompt": "Who is the Governor General of Canada?",
+      "options": [
+        "Louise Arbour",
+        "Mary Simon",
+        "David Johnston",
+        "Julie Payette"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Governor General represents the King (the Sovereign) in Canada.",
+      "source": {
+        "chapter": "How Canadians Govern Themselves",
+        "pdfPage": 28
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": true,
+      "tags": [
+        "gg",
+        "current-facts"
+      ],
+      "context": "The Governor General is appointed by the Sovereign on the advice of the Prime Minister, usually for about five years, and carries out the Crown's constitutional and ceremonial duties. Current office-holders can change — verify the latest near your test date (the app refreshes these automatically)."
+    },
+    {
+      "id": "current-ruling-party-001",
+      "category": "elections",
+      "type": "multipleChoice",
+      "prompt": "Which political party is currently in power federally?",
+      "options": [
+        "Liberal Party",
+        "Conservative Party",
+        "New Democratic Party",
+        "Bloc Québécois"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Liberal Party currently forms the federal government.",
+      "source": {
+        "chapter": "Federal Elections",
+        "pdfPage": 31
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": true,
+      "tags": [
+        "party",
+        "current-facts"
+      ],
+      "context": "After a federal election, the party with the most seats in the House of Commons is invited by the Governor General to form the government. Current office-holders can change — verify the latest near your test date (the app refreshes these automatically)."
+    },
+    {
+      "id": "current-opposition-001",
+      "category": "elections",
+      "type": "multipleChoice",
+      "prompt": "Which party is the Official Opposition in the House of Commons?",
+      "options": [
+        "Conservative Party",
+        "New Democratic Party",
+        "Liberal Party",
+        "Green Party"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Conservative Party is currently the Official Opposition.",
+      "source": {
+        "chapter": "Federal Elections",
+        "pdfPage": 31
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": true,
+      "tags": [
+        "opposition",
+        "current-facts"
+      ],
+      "context": "The Official Opposition — also called His Majesty's Loyal Opposition — is the party with the second-most seats; its role is to hold the government to account. Current office-holders can change — verify the latest near your test date (the app refreshes these automatically)."
+    },
+    {
+      "id": "on-premier-001",
+      "category": "government",
+      "type": "multipleChoice",
+      "prompt": "Who is the Premier of Ontario?",
+      "options": [
+        "Doug Ford",
+        "Kathleen Wynne",
+        "Marit Stiles",
+        "Olivia Chow"
+      ],
+      "correctIndex": 0,
+      "explanation": "Doug Ford (Progressive Conservative) is the Premier of Ontario.",
+      "source": {
+        "chapter": "How Canadians Govern Themselves",
+        "pdfPage": 28
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": true,
+      "tags": [
+        "premier",
+        "ontario",
+        "current-facts"
+      ],
+      "context": "A Premier is the head of government of a province — the provincial equivalent of the Prime Minister. Current office-holders can change — verify the latest near your test date (the app refreshes these automatically).",
+      "provinceTag": "on"
+    },
+    {
+      "id": "on-lg-001",
+      "category": "government",
+      "type": "multipleChoice",
+      "prompt": "Who is the Lieutenant Governor of Ontario?",
+      "options": [
+        "Edith Dumont",
+        "Elizabeth Dowdeswell",
+        "David Onley",
+        "James Bartleman"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Lieutenant Governor represents the King (the Sovereign) in Ontario.",
+      "source": {
+        "chapter": "How Canadians Govern Themselves",
+        "pdfPage": 28
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": true,
+      "tags": [
+        "lieutenant-governor",
+        "ontario",
+        "current-facts"
+      ],
+      "context": "Each province has a Lieutenant Governor who carries out the Crown's role provincially, just as the Governor General does federally. Current office-holders can change — verify the latest near your test date (the app refreshes these automatically).",
+      "provinceTag": "on"
+    },
+    {
+      "id": "on-opposition-leader-001",
+      "category": "elections",
+      "type": "multipleChoice",
+      "prompt": "Who is the Leader of the Opposition in Ontario?",
+      "options": [
+        "Marit Stiles",
+        "Bonnie Crombie",
+        "Doug Ford",
+        "Andrea Horwath"
+      ],
+      "correctIndex": 0,
+      "explanation": "Marit Stiles leads the Ontario NDP, the Official Opposition at Queen's Park.",
+      "source": {
+        "chapter": "Federal Elections",
+        "pdfPage": 34
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": true,
+      "tags": [
+        "opposition",
+        "ontario",
+        "current-facts"
+      ],
+      "context": "The provincial Opposition holds the governing party to account in the provincial legislature. Current office-holders can change — verify the latest near your test date (the app refreshes these automatically).",
+      "provinceTag": "on"
+    },
+    {
+      "id": "on-mayor-toronto-001",
+      "category": "government",
+      "type": "multipleChoice",
+      "prompt": "Who is the Mayor of Toronto?",
+      "options": [
+        "Olivia Chow",
+        "John Tory",
+        "Doug Ford",
+        "Rob Ford"
+      ],
+      "correctIndex": 0,
+      "explanation": "Olivia Chow is the Mayor of Toronto, the head of the city's municipal government.",
+      "source": {
+        "chapter": "How Canadians Govern Themselves",
+        "pdfPage": 33
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": true,
+      "tags": [
+        "mayor",
+        "toronto",
+        "ontario",
+        "current-facts"
+      ],
+      "context": "A mayor leads a municipal (local) government, which handles services like transit, water, snow removal and policing. Current office-holders can change — verify the latest near your test date (the app refreshes these automatically).",
+      "provinceTag": "on"
+    },
+    {
+      "id": "curated-freedoms-001",
+      "category": "rightsResponsibilities",
+      "type": "multipleChoice",
+      "prompt": "Which is one of the four fundamental freedoms in the Charter?",
+      "options": [
+        "Freedom of peaceful assembly",
+        "Freedom to own property",
+        "Freedom from taxation",
+        "Freedom to carry weapons"
+      ],
+      "correctIndex": 0,
+      "explanation": "Peaceful assembly is one of the four fundamental freedoms.",
+      "source": {
+        "chapter": "Rights & Responsibilities",
+        "pdfPage": 8
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "charter",
+        "freedoms"
+      ],
+      "context": "The four fundamental freedoms are: (1) conscience and religion; (2) thought, belief, opinion and expression, including the press; (3) peaceful assembly; and (4) association."
+    },
+    {
+      "id": "gen-cap-fwd-00",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "What is the capital of Ontario?",
+      "options": [
+        "Toronto",
+        "Québec City",
+        "Halifax",
+        "Fredericton"
+      ],
+      "correctIndex": 0,
+      "explanation": "Toronto is the capital of Ontario.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "easy",
+      "isTimeSensitive": false,
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "Toronto is Canada's largest city and its financial centre. Keep in mind: the capital of Canada is Ottawa (also in Ontario) — a very common mix-up."
+    },
+    {
+      "id": "gen-cap-fwd-01",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "What is the capital of Quebec?",
+      "options": [
+        "Québec City",
+        "Toronto",
+        "Halifax",
+        "Fredericton"
+      ],
+      "correctIndex": 0,
+      "explanation": "Québec City is the capital of Quebec.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "easy",
+      "isTimeSensitive": false,
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "Québec City, founded by Champlain in 1608, is one of the oldest cities in North America and the only fortified (walled) city north of Mexico. Montréal is Quebec's largest city."
+    },
+    {
+      "id": "gen-cap-fwd-02",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "What is the capital of Nova Scotia?",
+      "options": [
+        "Halifax",
+        "Toronto",
+        "Québec City",
+        "Fredericton"
+      ],
+      "correctIndex": 0,
+      "explanation": "Halifax is the capital of Nova Scotia.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "easy",
+      "isTimeSensitive": false,
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "Halifax is Canada's largest east-coast port — deep-water and ice-free — and home to Canada's largest naval base."
+    },
+    {
+      "id": "gen-cap-fwd-03",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "What is the capital of New Brunswick?",
+      "options": [
+        "Fredericton",
+        "Toronto",
+        "Québec City",
+        "Halifax"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fredericton is the capital of New Brunswick.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "easy",
+      "isTimeSensitive": false,
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "Fredericton is the capital of New Brunswick, Canada's only officially bilingual province. Don't confuse Saint John, NB (its largest city) with St. John's, NL."
+    },
+    {
+      "id": "gen-cap-fwd-04",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "What is the capital of Manitoba?",
+      "options": [
+        "Winnipeg",
+        "Toronto",
+        "Québec City",
+        "Halifax"
+      ],
+      "correctIndex": 0,
+      "explanation": "Winnipeg is the capital of Manitoba.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "easy",
+      "isTimeSensitive": false,
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "Winnipeg, at the famous Portage and Main intersection, is a major transport hub; its St. Boniface district is one of Western Canada's largest French-speaking communities."
+    },
+    {
+      "id": "gen-cap-fwd-05",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "What is the capital of British Columbia?",
+      "options": [
+        "Victoria",
+        "Toronto",
+        "Québec City",
+        "Halifax"
+      ],
+      "correctIndex": 0,
+      "explanation": "Victoria is the capital of British Columbia.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "easy",
+      "isTimeSensitive": false,
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "Victoria, on Vancouver Island, is named after Queen Victoria. Don't confuse it with Vancouver — BC's largest city and busiest port, which is on the mainland."
+    },
+    {
+      "id": "gen-cap-fwd-06",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "What is the capital of Prince Edward Island?",
+      "options": [
+        "Charlottetown",
+        "Toronto",
+        "Québec City",
+        "Halifax"
+      ],
+      "correctIndex": 0,
+      "explanation": "Charlottetown is the capital of Prince Edward Island.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "easy",
+      "isTimeSensitive": false,
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "Charlottetown is the 'Birthplace of Confederation' — it hosted the 1864 conference — and is the capital of PEI, Canada's smallest province."
+    },
+    {
+      "id": "gen-cap-fwd-07",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "What is the capital of Saskatchewan?",
+      "options": [
+        "Regina",
+        "Toronto",
+        "Québec City",
+        "Halifax"
+      ],
+      "correctIndex": 0,
+      "explanation": "Regina is the capital of Saskatchewan.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "easy",
+      "isTimeSensitive": false,
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "Regina (Latin for 'queen') is home to the RCMP training academy; Saskatchewan is the 'breadbasket of the world' and rich in potash and uranium."
+    },
+    {
+      "id": "gen-cap-fwd-08",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "What is the capital of Alberta?",
+      "options": [
+        "Edmonton",
+        "Toronto",
+        "Québec City",
+        "Halifax"
+      ],
+      "correctIndex": 0,
+      "explanation": "Edmonton is the capital of Alberta.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "easy",
+      "isTimeSensitive": false,
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "Edmonton is Alberta's capital and a gateway to the northern oil sands. Don't confuse Edmonton (the capital) with Calgary, Alberta's largest city."
+    },
+    {
+      "id": "gen-cap-fwd-09",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "What is the capital of Newfoundland and Labrador?",
+      "options": [
+        "St. John's",
+        "Toronto",
+        "Québec City",
+        "Halifax"
+      ],
+      "correctIndex": 0,
+      "explanation": "St. John's is the capital of Newfoundland and Labrador.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "easy",
+      "isTimeSensitive": false,
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "St. John's is the most easterly city in North America, one of the continent's oldest, and keeps its own half-hour time zone. Don't confuse St. John's, NL with Saint John, NB."
+    },
+    {
+      "id": "gen-cap-fwd-10",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "What is the capital of Northwest Territories?",
+      "options": [
+        "Yellowknife",
+        "Toronto",
+        "Québec City",
+        "Halifax"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yellowknife is the capital of Northwest Territories.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "easy",
+      "isTimeSensitive": false,
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "Yellowknife, the 'diamond capital of North America', sits on Great Slave Lake. Keep in mind the three northern capitals: Whitehorse (Yukon), Yellowknife (NWT), Iqaluit (Nunavut)."
+    },
+    {
+      "id": "gen-cap-fwd-11",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "What is the capital of Yukon?",
+      "options": [
+        "Whitehorse",
+        "Toronto",
+        "Québec City",
+        "Halifax"
+      ],
+      "correctIndex": 0,
+      "explanation": "Whitehorse is the capital of Yukon.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "easy",
+      "isTimeSensitive": false,
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "Whitehorse, Yukon's capital, grew from the 1890s Klondike Gold Rush; Mount Logan, Canada's highest mountain, is in Yukon. Keep in mind the three northern capitals: Whitehorse (Yukon), Yellowknife (NWT), Iqaluit (Nunavut)."
+    },
+    {
+      "id": "gen-cap-fwd-12",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "What is the capital of Nunavut?",
+      "options": [
+        "Iqaluit",
+        "Toronto",
+        "Québec City",
+        "Halifax"
+      ],
+      "correctIndex": 0,
+      "explanation": "Iqaluit is the capital of Nunavut.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "easy",
+      "isTimeSensitive": false,
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "Iqaluit (formerly Frobisher Bay) is the capital of Nunavut, created in 1999; about 85% of its people are Inuit. Keep in mind the three northern capitals: Whitehorse (Yukon), Yellowknife (NWT), Iqaluit (Nunavut)."
+    },
+    {
+      "id": "gen-cap-rev-00",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which province or territory has Toronto as its capital?",
+      "options": [
+        "Ontario",
+        "Quebec",
+        "Nova Scotia",
+        "New Brunswick"
+      ],
+      "correctIndex": 0,
+      "explanation": "Toronto is the capital of Ontario.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "Toronto is Canada's largest city and its financial centre. Keep in mind: the capital of Canada is Ottawa (also in Ontario) — a very common mix-up."
+    },
+    {
+      "id": "gen-cap-rev-01",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which province or territory has Québec City as its capital?",
+      "options": [
+        "Quebec",
+        "Ontario",
+        "Nova Scotia",
+        "New Brunswick"
+      ],
+      "correctIndex": 0,
+      "explanation": "Québec City is the capital of Quebec.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "Québec City, founded by Champlain in 1608, is one of the oldest cities in North America and the only fortified (walled) city north of Mexico. Montréal is Quebec's largest city."
+    },
+    {
+      "id": "gen-cap-rev-02",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which province or territory has Halifax as its capital?",
+      "options": [
+        "Nova Scotia",
+        "Ontario",
+        "Quebec",
+        "New Brunswick"
+      ],
+      "correctIndex": 0,
+      "explanation": "Halifax is the capital of Nova Scotia.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "Halifax is Canada's largest east-coast port — deep-water and ice-free — and home to Canada's largest naval base."
+    },
+    {
+      "id": "gen-cap-rev-03",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which province or territory has Fredericton as its capital?",
+      "options": [
+        "New Brunswick",
+        "Ontario",
+        "Quebec",
+        "Nova Scotia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fredericton is the capital of New Brunswick.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "Fredericton is the capital of New Brunswick, Canada's only officially bilingual province. Don't confuse Saint John, NB (its largest city) with St. John's, NL."
+    },
+    {
+      "id": "gen-cap-rev-04",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which province or territory has Winnipeg as its capital?",
+      "options": [
+        "Manitoba",
+        "Ontario",
+        "Quebec",
+        "Nova Scotia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Winnipeg is the capital of Manitoba.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "Winnipeg, at the famous Portage and Main intersection, is a major transport hub; its St. Boniface district is one of Western Canada's largest French-speaking communities."
+    },
+    {
+      "id": "gen-cap-rev-05",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which province or territory has Victoria as its capital?",
+      "options": [
+        "British Columbia",
+        "Ontario",
+        "Quebec",
+        "Nova Scotia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Victoria is the capital of British Columbia.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "Victoria, on Vancouver Island, is named after Queen Victoria. Don't confuse it with Vancouver — BC's largest city and busiest port, which is on the mainland."
+    },
+    {
+      "id": "gen-cap-rev-06",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which province or territory has Charlottetown as its capital?",
+      "options": [
+        "Prince Edward Island",
+        "Ontario",
+        "Quebec",
+        "Nova Scotia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Charlottetown is the capital of Prince Edward Island.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "Charlottetown is the 'Birthplace of Confederation' — it hosted the 1864 conference — and is the capital of PEI, Canada's smallest province."
+    },
+    {
+      "id": "gen-cap-rev-07",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which province or territory has Regina as its capital?",
+      "options": [
+        "Saskatchewan",
+        "Ontario",
+        "Quebec",
+        "Nova Scotia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Regina is the capital of Saskatchewan.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "Regina (Latin for 'queen') is home to the RCMP training academy; Saskatchewan is the 'breadbasket of the world' and rich in potash and uranium."
+    },
+    {
+      "id": "gen-cap-rev-08",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which province or territory has Edmonton as its capital?",
+      "options": [
+        "Alberta",
+        "Ontario",
+        "Quebec",
+        "Nova Scotia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Edmonton is the capital of Alberta.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "Edmonton is Alberta's capital and a gateway to the northern oil sands. Don't confuse Edmonton (the capital) with Calgary, Alberta's largest city."
+    },
+    {
+      "id": "gen-cap-rev-09",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which province or territory has St. John's as its capital?",
+      "options": [
+        "Newfoundland and Labrador",
+        "Ontario",
+        "Quebec",
+        "Nova Scotia"
+      ],
+      "correctIndex": 0,
+      "explanation": "St. John's is the capital of Newfoundland and Labrador.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "St. John's is the most easterly city in North America, one of the continent's oldest, and keeps its own half-hour time zone. Don't confuse St. John's, NL with Saint John, NB."
+    },
+    {
+      "id": "gen-cap-rev-10",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which province or territory has Yellowknife as its capital?",
+      "options": [
+        "Northwest Territories",
+        "Ontario",
+        "Quebec",
+        "Nova Scotia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yellowknife is the capital of Northwest Territories.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "Yellowknife, the 'diamond capital of North America', sits on Great Slave Lake. Keep in mind the three northern capitals: Whitehorse (Yukon), Yellowknife (NWT), Iqaluit (Nunavut)."
+    },
+    {
+      "id": "gen-cap-rev-11",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which province or territory has Whitehorse as its capital?",
+      "options": [
+        "Yukon",
+        "Ontario",
+        "Quebec",
+        "Nova Scotia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Whitehorse is the capital of Yukon.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "Whitehorse, Yukon's capital, grew from the 1890s Klondike Gold Rush; Mount Logan, Canada's highest mountain, is in Yukon. Keep in mind the three northern capitals: Whitehorse (Yukon), Yellowknife (NWT), Iqaluit (Nunavut)."
+    },
+    {
+      "id": "gen-cap-rev-12",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which province or territory has Iqaluit as its capital?",
+      "options": [
+        "Nunavut",
+        "Ontario",
+        "Quebec",
+        "Nova Scotia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Iqaluit is the capital of Nunavut.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "capital",
+        "geography"
+      ],
+      "context": "Iqaluit (formerly Frobisher Bay) is the capital of Nunavut, created in 1999; about 85% of its people are Inuit. Keep in mind the three northern capitals: Whitehorse (Yukon), Yellowknife (NWT), Iqaluit (Nunavut)."
+    },
+    {
+      "id": "gen-date-00",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "In what year was Confederation (the Dominion of Canada created)?",
+      "options": [
+        "1867",
+        "1864",
+        "1871",
+        "1812"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct year is 1867.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 18
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "dates"
+      ],
+      "context": "On July 1, 1867 the British North America Act united Ontario, Quebec, Nova Scotia and New Brunswick into the Dominion of Canada. July 1 is celebrated as Canada Day."
+    },
+    {
+      "id": "gen-date-01",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "In what year did the War of 1812 begin?",
+      "options": [
+        "1812",
+        "1759",
+        "1867",
+        "1814"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct year is 1812.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 16
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "dates"
+      ],
+      "context": "The United States invaded Canada in 1812 but was defeated, helping ensure Canada would remain independent of the U.S. Laura Secord and Sir Isaac Brock are famous figures from this war."
+    },
+    {
+      "id": "gen-date-02",
+      "category": "rightsResponsibilities",
+      "type": "multipleChoice",
+      "prompt": "When did the Canadian Charter of Rights and Freedoms become part of the Constitution?",
+      "options": [
+        "1982",
+        "1867",
+        "1931",
+        "1960"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct year is 1982.",
+      "source": {
+        "chapter": "Rights & Responsibilities",
+        "pdfPage": 8
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "dates"
+      ],
+      "context": "In 1982 the Constitution was 'patriated' and the Charter was added, guaranteeing fundamental freedoms and rights to all Canadians."
+    },
+    {
+      "id": "gen-date-03",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "In what year was the Battle of Vimy Ridge?",
+      "options": [
+        "1917",
+        "1944",
+        "1899",
+        "1812"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct year is 1917.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 20
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "dates"
+      ],
+      "context": "At Vimy Ridge (April 9, 1917) the Canadian Corps won a defining First World War victory. April 9 is marked as Vimy Day."
+    },
+    {
+      "id": "gen-date-04",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "In what year did Nunavut become a territory?",
+      "options": [
+        "1999",
+        "1949",
+        "1905",
+        "1982"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct year is 1999.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 19
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "dates"
+      ],
+      "context": "Nunavut ('our land' in Inuktitut) was created in 1999 from the eastern Northwest Territories; about 85% of its people are Inuit."
+    },
+    {
+      "id": "gen-date-05",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "In what year did Newfoundland and Labrador join Canada?",
+      "options": [
+        "1949",
+        "1867",
+        "1905",
+        "1999"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct year is 1949.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 19
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "dates"
+      ],
+      "context": "Newfoundland and Labrador was the last province to join Confederation, in 1949."
+    },
+    {
+      "id": "gen-date-06",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "In what year was the last spike of the Canadian Pacific Railway driven?",
+      "options": [
+        "1885",
+        "1867",
+        "1905",
+        "1914"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct year is 1885.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 20
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "dates"
+      ],
+      "context": "The CPR was completed in 1885 (last spike driven by Donald Smith), a symbol of national unity linking Canada from sea to sea. Chinese labourers played a major role."
+    },
+    {
+      "id": "gen-date-07",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "In what year did the Battle of the Plains of Abraham take place?",
+      "options": [
+        "1759",
+        "1812",
+        "1867",
+        "1604"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct year is 1759.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 15
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "dates"
+      ],
+      "context": "In 1759 the British defeated the French at Québec City, ending France's empire in America. Both commanders, Wolfe and Montcalm, died."
+    },
+    {
+      "id": "gen-date-08",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "Which Act first granted elected assemblies and split Quebec into Upper and Lower Canada?",
+      "options": [
+        "The Constitutional Act of 1791",
+        "The Constitutional Act of 1867",
+        "The Quebec Act of 1774",
+        "The Constitution Act of 1982"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct year is The Constitutional Act of 1791.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 17
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "dates"
+      ],
+      "context": "The Constitutional Act of 1791 created Upper Canada (now Ontario) and Lower Canada (now Quebec) and gave them their first elected legislative assemblies."
+    },
+    {
+      "id": "gen-date-09",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "Which province was the first to give women the right to vote (1916)?",
+      "options": [
+        "Manitoba",
+        "Quebec",
+        "Ontario",
+        "Nova Scotia"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct year is Manitoba.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 21
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "dates"
+      ],
+      "context": "Manitoba was first to grant women the provincial vote, in 1916. Women won the federal vote in 1917–1918; Agnes Macphail became the first female MP in 1921."
+    },
+    {
+      "id": "bk-000",
+      "category": "whoWeAre",
+      "type": "multipleChoice",
+      "prompt": "Who are the Aboriginal peoples of Canada?",
+      "options": [
+        "The first people to live in Canada",
+        "Settlers who came from France",
+        "United Empire Loyalists",
+        "Fur traders from Britain"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The first people to live in Canada.",
+      "source": {
+        "chapter": "Who We Are",
+        "pdfPage": 10
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Also called Indigenous peoples. The three groups are First Nations, Inuit and Métis."
+    },
+    {
+      "id": "bk-001",
+      "category": "whoWeAre",
+      "type": "multipleChoice",
+      "prompt": "From whom are the Métis descended?",
+      "options": [
+        "Early French and English fur traders and First Nations women",
+        "Acadian settlers only",
+        "United Empire Loyalists",
+        "Inuit of the Arctic"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Early French and English fur traders and First Nations women.",
+      "source": {
+        "chapter": "Who We Are",
+        "pdfPage": 10
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Most Métis live in the Prairies and speak French, English or Michif."
+    },
+    {
+      "id": "bk-002",
+      "category": "whoWeAre",
+      "type": "multipleChoice",
+      "prompt": "How did Aboriginal peoples feel about residential schools?",
+      "options": [
+        "They did not welcome them — their language and culture were prohibited",
+        "They welcomed the free education",
+        "They were not affected by them",
+        "They ran the schools themselves"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is They did not welcome them — their language and culture were prohibited.",
+      "source": {
+        "chapter": "Who We Are",
+        "pdfPage": 10
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Keep in mind: the Government of Canada apologized for the residential-school system in 2008."
+    },
+    {
+      "id": "bk-003",
+      "category": "whoWeAre",
+      "type": "multipleChoice",
+      "prompt": "Which Aboriginal group makes up more than half the population of the Northwest Territories and Nunavut?",
+      "options": [
+        "The Inuit",
+        "First Nations",
+        "The Métis",
+        "The Acadians"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The Inuit.",
+      "source": {
+        "chapter": "Who We Are",
+        "pdfPage": 10
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Inuit means 'the people' in Inuktitut; they live mostly in the Arctic."
+    },
+    {
+      "id": "bk-004",
+      "category": "whoWeAre",
+      "type": "multipleChoice",
+      "prompt": "Why are Aboriginal peoples working toward self-government?",
+      "options": [
+        "To keep their cultures and languages alive and regain control over decisions affecting them",
+        "To separate from Canada",
+        "To pay lower taxes",
+        "To join the United States"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is To keep their cultures and languages alive and regain control over decisions affecting them.",
+      "source": {
+        "chapter": "Who We Are",
+        "pdfPage": 10
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Self-government agreements give communities more control over their own affairs."
+    },
+    {
+      "id": "bk-005",
+      "category": "government",
+      "type": "multipleChoice",
+      "prompt": "Who has major responsibilities on First Nations reserves?",
+      "options": [
+        "Band chiefs and councillors",
+        "The mayor",
+        "The Lieutenant Governor",
+        "The Governor General"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Band chiefs and councillors.",
+      "source": {
+        "chapter": "How Canadians Govern Themselves",
+        "pdfPage": 10
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Bands elect chiefs and councillors to run reserve affairs."
+    },
+    {
+      "id": "bk-006",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "Where did the first European settlers in Canada come from?",
+      "options": [
+        "France",
+        "Britain",
+        "Spain",
+        "Portugal"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is France.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 14
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "The French settled first; the British came later. Together with Aboriginal peoples they are the three founding peoples."
+    },
+    {
+      "id": "bk-007",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "Why did early explorers first come to Atlantic Canada?",
+      "options": [
+        "To fish and to trade with Aboriginal peoples",
+        "To build railways",
+        "To mine for gold",
+        "To grow wheat"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is To fish and to trade with Aboriginal peoples.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 14
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "The rich Atlantic fishery drew Europeans across the ocean."
+    },
+    {
+      "id": "bk-008",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which three industries helped early settlers build communities in the Atlantic region?",
+      "options": [
+        "Farming, fishing and shipbuilding",
+        "Oil, gas and mining",
+        "Banking, trade and law",
+        "Fur, timber and railways"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Farming, fishing and shipbuilding.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 14
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "These industries built strong Atlantic communities."
+    },
+    {
+      "id": "bk-009",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "Who were the United Empire Loyalists?",
+      "options": [
+        "Settlers who left the United States during and after the American Revolution",
+        "French colonists in Quebec",
+        "Chinese railway workers",
+        "Arctic explorers"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Settlers who left the United States during and after the American Revolution.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 14
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "About 40,000 Loyalists resettled in what is now Canada."
+    },
+    {
+      "id": "bk-010",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "When did settlers from France first establish communities on the St. Lawrence River?",
+      "options": [
+        "The early 1600s",
+        "The early 1500s",
+        "The late 1700s",
+        "The early 1800s"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The early 1600s.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 14
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "New France grew along the St. Lawrence in the 1600s."
+    },
+    {
+      "id": "bk-011",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "Who are the Acadians?",
+      "options": [
+        "Descendants of French colonists who began settling the Maritimes in 1604",
+        "The people of Quebec",
+        "United Empire Loyalists",
+        "First Nations of the Prairies"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Descendants of French colonists who began settling the Maritimes in 1604.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 14
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Don't confuse Acadians (Maritimes) with the Québécois (Quebec). Many Acadians were deported in 1755 — the Great Upheaval."
+    },
+    {
+      "id": "bk-012",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "Which trade was important to Canada's economy for more than 300 years?",
+      "options": [
+        "The fur trade",
+        "The fishing trade",
+        "The timber trade",
+        "The wheat trade"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The fur trade.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 14
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "The fur trade drove exploration deep into the continent."
+    },
+    {
+      "id": "bk-013",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "Which company controlled the fur trade?",
+      "options": [
+        "The Hudson's Bay Company",
+        "The North American Trading Company",
+        "The East India Company",
+        "The Canadian Pacific Company"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The Hudson's Bay Company.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 14
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "The HBC once governed a vast territory called Rupert's Land."
+    },
+    {
+      "id": "bk-014",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "In the War of 1812, who invaded Canada and was defeated?",
+      "options": [
+        "The United States",
+        "Britain",
+        "France",
+        "Spain"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The United States.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 16
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "The failed U.S. invasion ensured Canada would remain independent. Laura Secord and Sir Isaac Brock are war heroes."
+    },
+    {
+      "id": "bk-015",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "Who became the first leader of a responsible government in the Canadas in 1849?",
+      "options": [
+        "Sir Louis-Hippolyte La Fontaine",
+        "Sir John A. Macdonald",
+        "Sir Wilfrid Laurier",
+        "Sir Sam Steele"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Sir Louis-Hippolyte La Fontaine.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 18
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "He was a champion of French-language rights — a role like an early prime minister."
+    },
+    {
+      "id": "bk-016",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "Who was Sir Sam Steele?",
+      "options": [
+        "A famous frontier hero, Mounted Policeman and soldier",
+        "The first Prime Minister",
+        "A Father of Confederation",
+        "An Arctic explorer"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is A famous frontier hero, Mounted Policeman and soldier.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 20
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "He helped bring law and order to the West and North."
+    },
+    {
+      "id": "bk-017",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "Which Act first granted Canadians legislative assemblies elected by the people?",
+      "options": [
+        "The Constitution Act of 1791",
+        "The British North America Act, 1867",
+        "The Constitution Act, 1982",
+        "The Quebec Act, 1774"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The Constitution Act of 1791.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 16
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "It also created Upper Canada (Ontario) and Lower Canada (Quebec)."
+    },
+    {
+      "id": "bk-018",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "What made immigration to western Canada much easier in the late 1800s?",
+      "options": [
+        "A railway built across the Prairies to the Pacific",
+        "A highway to the Arctic",
+        "Free ocean travel",
+        "A canal to the Pacific"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is A railway built across the Prairies to the Pacific.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 20
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "The Canadian Pacific Railway (CPR) tied the new country together."
+    },
+    {
+      "id": "bk-019",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "Who played an important part in building the Canadian Pacific Railway?",
+      "options": [
+        "Chinese labourers",
+        "United Empire Loyalists",
+        "Acadian settlers",
+        "Inuit guides"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Chinese labourers.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 20
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Many died in the dangerous work and were later charged the discriminatory Head Tax."
+    },
+    {
+      "id": "bk-020",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "What was the 'Head Tax'?",
+      "options": [
+        "A race-based entry fee charged to Chinese immigrants",
+        "A tax on tea",
+        "A property tax",
+        "A fee charged to all newcomers"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is A race-based entry fee charged to Chinese immigrants.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 20
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Canada formally apologized for the Head Tax in 2006."
+    },
+    {
+      "id": "bk-021",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "Who was General Sir Arthur Currie?",
+      "options": [
+        "Canada's greatest soldier in the First World War",
+        "A Father of Confederation",
+        "The first French-Canadian Prime Minister",
+        "An Arctic explorer"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Canada's greatest soldier in the First World War.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 22
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "He commanded the Canadian Corps, including at Vimy Ridge (1917)."
+    },
+    {
+      "id": "bk-022",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "Approximately how many Canadians served in the First World War?",
+      "options": [
+        "More than 600,000",
+        "About 60,000",
+        "About 1.5 million",
+        "About 100,000"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is More than 600,000.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 22
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "About 60,000 died — the war helped forge a national identity."
+    },
+    {
+      "id": "bk-023",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "What was the Women's Suffrage Movement?",
+      "options": [
+        "An organized effort by women to gain the right to vote",
+        "A labour union",
+        "A temperance society",
+        "A political party"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is An organized effort by women to gain the right to vote.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 21
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Dr. Emily Stowe founded the movement; Manitoba was first to give women the vote (1916)."
+    },
+    {
+      "id": "bk-024",
+      "category": "modernCanada",
+      "type": "multipleChoice",
+      "prompt": "What was Quebec's era of rapid change in the 1960s called?",
+      "options": [
+        "The Quiet Revolution",
+        "Confederation",
+        "The Great Upheaval",
+        "Patriation"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The Quiet Revolution.",
+      "source": {
+        "chapter": "Modern Canada",
+        "pdfPage": 24
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "It rapidly modernized Quebec's society, economy and government."
+    },
+    {
+      "id": "bk-025",
+      "category": "whoWeAre",
+      "type": "multipleChoice",
+      "prompt": "Who are the Québécois?",
+      "options": [
+        "The people of Quebec",
+        "The people of the Maritimes",
+        "French fur traders",
+        "The Acadians"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The people of Quebec.",
+      "source": {
+        "chapter": "Who We Are",
+        "pdfPage": 24
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "The House of Commons recognized that the Québécois form a nation within a united Canada."
+    },
+    {
+      "id": "bk-026",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "What does Confederation refer to?",
+      "options": [
+        "The 1867 union of Ontario, Quebec, New Brunswick and Nova Scotia into Canada",
+        "The 1982 Constitution Act",
+        "The end of the War of 1812",
+        "Joining the Commonwealth"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The 1867 union of Ontario, Quebec, New Brunswick and Nova Scotia into Canada.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 18
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Confederation took effect on July 1, 1867."
+    },
+    {
+      "id": "bk-027",
+      "category": "government",
+      "type": "multipleChoice",
+      "prompt": "What is the Canadian Constitution?",
+      "options": [
+        "The system of laws and conventions by which Canada governs itself",
+        "A single law written in Britain",
+        "The national anthem",
+        "Only the Charter of Rights"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The system of laws and conventions by which Canada governs itself.",
+      "source": {
+        "chapter": "How Canadians Govern Themselves",
+        "pdfPage": 18
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "It includes the 1867 and 1982 Constitution Acts and unwritten conventions."
+    },
+    {
+      "id": "bk-028",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "In what year did Confederation take place?",
+      "options": [
+        "1867",
+        "1791",
+        "1812",
+        "1982"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is 1867.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 18
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Don't confuse 1867 (Confederation) with 1982 (the Charter)."
+    },
+    {
+      "id": "bk-029",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "Why is the British North America Act important?",
+      "options": [
+        "It created the self-governing Dominion of Canada by uniting four provinces",
+        "It gave women the vote",
+        "It abolished the monarchy",
+        "It created the Charter of Rights"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is It created the self-governing Dominion of Canada by uniting four provinces.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 18
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "The BNA Act came into effect in 1867; it is now called the Constitution Act, 1867."
+    },
+    {
+      "id": "bk-030",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "Which four provinces first formed Confederation?",
+      "options": [
+        "Ontario, Quebec, New Brunswick and Nova Scotia",
+        "Ontario, Quebec, Manitoba and British Columbia",
+        "Nova Scotia, New Brunswick, PEI and Newfoundland",
+        "Quebec, Ontario, Alberta and Manitoba"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Ontario, Quebec, New Brunswick and Nova Scotia.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 18
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "The original four grew to today's ten provinces and three territories."
+    },
+    {
+      "id": "bk-031",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which was the last province to join Canada?",
+      "options": [
+        "Newfoundland and Labrador",
+        "British Columbia",
+        "Prince Edward Island",
+        "Alberta"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Newfoundland and Labrador.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 18
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Newfoundland and Labrador joined in 1949. (Nunavut, 1999, is a territory, not a province.)"
+    },
+    {
+      "id": "bk-032",
+      "category": "government",
+      "type": "multipleChoice",
+      "prompt": "Why is the Constitution Act of 1982 important?",
+      "options": [
+        "It let Canada amend its Constitution without Britain and added the Charter of Rights",
+        "It created Confederation",
+        "It started the fur trade",
+        "It abolished the Senate"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is It let Canada amend its Constitution without Britain and added the Charter of Rights.",
+      "source": {
+        "chapter": "How Canadians Govern Themselves",
+        "pdfPage": 18
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Bringing the Constitution fully under Canadian control was called 'patriation'."
+    },
+    {
+      "id": "bk-033",
+      "category": "rightsResponsibilities",
+      "type": "multipleChoice",
+      "prompt": "What part of the Constitution legally protects the basic rights and freedoms of Canadians?",
+      "options": [
+        "The Canadian Charter of Rights and Freedoms",
+        "The British North America Act",
+        "Magna Carta",
+        "The Criminal Code"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The Canadian Charter of Rights and Freedoms.",
+      "source": {
+        "chapter": "Rights & Responsibilities",
+        "pdfPage": 8
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "The Charter became part of the Constitution in 1982."
+    },
+    {
+      "id": "bk-034",
+      "category": "rightsResponsibilities",
+      "type": "multipleChoice",
+      "prompt": "Name a fundamental freedom protected by the Charter.",
+      "options": [
+        "Freedom of religion",
+        "The right to a driver's licence",
+        "The right to free housing",
+        "The right to a guaranteed job"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Freedom of religion.",
+      "source": {
+        "chapter": "Rights & Responsibilities",
+        "pdfPage": 9
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "The four fundamental freedoms: conscience & religion; thought, belief & expression; peaceful assembly; association."
+    },
+    {
+      "id": "bk-035",
+      "category": "rightsResponsibilities",
+      "type": "multipleChoice",
+      "prompt": "Name a legal right protected by the Charter.",
+      "options": [
+        "The right to a fair trial",
+        "The right to free university",
+        "The right to a passport at birth",
+        "The right to own a business"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The right to a fair trial.",
+      "source": {
+        "chapter": "Rights & Responsibilities",
+        "pdfPage": 9
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Legal rights also include life, liberty and security of the person."
+    },
+    {
+      "id": "bk-036",
+      "category": "rightsResponsibilities",
+      "type": "multipleChoice",
+      "prompt": "Who has the right to apply for a Canadian passport?",
+      "options": [
+        "Canadian citizens",
+        "Permanent residents",
+        "Anyone living in Canada",
+        "Refugee claimants"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Canadian citizens.",
+      "source": {
+        "chapter": "Rights & Responsibilities",
+        "pdfPage": 9
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Applying for a passport is a right that comes with citizenship."
+    },
+    {
+      "id": "bk-037",
+      "category": "rightsResponsibilities",
+      "type": "multipleChoice",
+      "prompt": "What does equality under the law mean in Canada?",
+      "options": [
+        "Protection against discrimination based on things like race, religion, sex, age or disability",
+        "Everyone earns the same pay",
+        "Everyone pays the same tax",
+        "Everyone must vote"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Protection against discrimination based on things like race, religion, sex, age or disability.",
+      "source": {
+        "chapter": "Rights & Responsibilities",
+        "pdfPage": 9
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Equality of women and men is a basic Canadian value."
+    },
+    {
+      "id": "bk-038",
+      "category": "rightsResponsibilities",
+      "type": "multipleChoice",
+      "prompt": "Name a responsibility of Canadian citizenship.",
+      "options": [
+        "Obeying the law",
+        "Owning property",
+        "Joining the army",
+        "Speaking French"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Obeying the law.",
+      "source": {
+        "chapter": "Rights & Responsibilities",
+        "pdfPage": 9
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Responsibilities include obeying the law, voting, serving on a jury, helping others and protecting our heritage."
+    },
+    {
+      "id": "bk-039",
+      "category": "rightsResponsibilities",
+      "type": "multipleChoice",
+      "prompt": "What do you promise when you take the Oath of Citizenship?",
+      "options": [
+        "To be faithful and bear true allegiance to the King and to observe Canada's laws",
+        "To give up your former citizenship",
+        "To serve in the military",
+        "To learn both official languages"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is To be faithful and bear true allegiance to the King and to observe Canada's laws.",
+      "source": {
+        "chapter": "Rights & Responsibilities",
+        "pdfPage": 9
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "The oath now recognizes the Aboriginal and treaty rights of First Nations, Inuit and Métis."
+    },
+    {
+      "id": "bk-040",
+      "category": "whoWeAre",
+      "type": "multipleChoice",
+      "prompt": "What are Canada's two official languages?",
+      "options": [
+        "English and French",
+        "English and Spanish",
+        "French and Inuktitut",
+        "English and Mandarin"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is English and French.",
+      "source": {
+        "chapter": "Who We Are",
+        "pdfPage": 10
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "They have equal status in Parliament and all federal institutions."
+    },
+    {
+      "id": "bk-041",
+      "category": "whoWeAre",
+      "type": "multipleChoice",
+      "prompt": "Where do English and French have equal status?",
+      "options": [
+        "In Parliament, the federal courts and all federal institutions",
+        "In every store",
+        "In all schools",
+        "In private companies"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is In Parliament, the federal courts and all federal institutions.",
+      "source": {
+        "chapter": "Who We Are",
+        "pdfPage": 10
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "This is required by the Official Languages Act."
+    },
+    {
+      "id": "bk-042",
+      "category": "whoWeAre",
+      "type": "multipleChoice",
+      "prompt": "Which province has the most bilingual Canadians?",
+      "options": [
+        "Quebec",
+        "Ontario",
+        "New Brunswick",
+        "British Columbia"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Quebec.",
+      "source": {
+        "chapter": "Who We Are",
+        "pdfPage": 10
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Don't confuse: New Brunswick is the only officially bilingual PROVINCE, but Quebec has the most bilingual people."
+    },
+    {
+      "id": "bk-043",
+      "category": "symbols",
+      "type": "multipleChoice",
+      "prompt": "What does the Canadian flag look like?",
+      "options": [
+        "White with a red border at each end and a red maple leaf in the centre",
+        "Red with a single white maple leaf",
+        "Blue and white with a fleur-de-lis",
+        "Red and white horizontal stripes"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is White with a red border at each end and a red maple leaf in the centre.",
+      "source": {
+        "chapter": "Canadian Symbols",
+        "pdfPage": 38
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "The maple-leaf flag was adopted in 1965."
+    },
+    {
+      "id": "bk-044",
+      "category": "symbols",
+      "type": "multipleChoice",
+      "prompt": "What is Canada's national anthem?",
+      "options": [
+        "O Canada",
+        "God Save the King",
+        "The Maple Leaf Forever",
+        "The True North"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is O Canada.",
+      "source": {
+        "chapter": "Canadian Symbols",
+        "pdfPage": 38
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "'God Save the King' is the royal anthem, not the national anthem."
+    },
+    {
+      "id": "bk-045",
+      "category": "symbols",
+      "type": "multipleChoice",
+      "prompt": "What is the first line of 'O Canada'?",
+      "options": [
+        "O Canada! Our home and native land!",
+        "God save our gracious King",
+        "The True North strong and free",
+        "From sea to sea"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is O Canada! Our home and native land!.",
+      "source": {
+        "chapter": "Canadian Symbols",
+        "pdfPage": 38
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "The English and French versions have different words."
+    },
+    {
+      "id": "bk-046",
+      "category": "symbols",
+      "type": "multipleChoice",
+      "prompt": "Where does the name 'Canada' come from?",
+      "options": [
+        "'Kanata', a First Nations word for village",
+        "A French word meaning 'north'",
+        "An English explorer's surname",
+        "A Latin word for 'land'"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is 'Kanata', a First Nations word for village.",
+      "source": {
+        "chapter": "Canadian Symbols",
+        "pdfPage": 12
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Jacques Cartier recorded the word in the 1530s."
+    },
+    {
+      "id": "bk-047",
+      "category": "symbols",
+      "type": "multipleChoice",
+      "prompt": "What is the tower in the centre of the Parliament buildings called?",
+      "options": [
+        "The Peace Tower",
+        "The Clock Tower",
+        "The Victoria Tower",
+        "The CN Tower"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The Peace Tower.",
+      "source": {
+        "chapter": "Canadian Symbols",
+        "pdfPage": 40
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Don't confuse the Peace Tower (Ottawa) with the CN Tower (Toronto)."
+    },
+    {
+      "id": "bk-048",
+      "category": "symbols",
+      "type": "multipleChoice",
+      "prompt": "What is Canada's own honours system, started in 1967, called?",
+      "options": [
+        "The Order of Canada",
+        "The Victoria Cross",
+        "The Order of Merit",
+        "The Cross of Valour"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The Order of Canada.",
+      "source": {
+        "chapter": "Canadian Symbols",
+        "pdfPage": 40
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Members may use the letters C.C., O.C. or C.M."
+    },
+    {
+      "id": "bk-049",
+      "category": "symbols",
+      "type": "multipleChoice",
+      "prompt": "When is Remembrance Day?",
+      "options": [
+        "November 11",
+        "July 1",
+        "October 31",
+        "February 15"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is November 11.",
+      "source": {
+        "chapter": "Canadian Symbols",
+        "pdfPage": 38
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "We wear a poppy to honour those who served and died in war."
+    },
+    {
+      "id": "bk-050",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "What is the capital city of Canada?",
+      "options": [
+        "Ottawa",
+        "Toronto",
+        "Montreal",
+        "Quebec City"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Ottawa.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 42
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Ottawa is in the province of Ontario."
+    },
+    {
+      "id": "bk-051",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Name the five regions of Canada.",
+      "options": [
+        "Atlantic, Central Canada, the Prairies, the West Coast and the North",
+        "East, West, North, South and Central",
+        "Maritime, Quebec, Ontario, Prairie and Pacific",
+        "Atlantic, Pacific, Arctic, Central and Southern"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Atlantic, Central Canada, the Prairies, the West Coast and the North.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 42
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Central Canada (Ontario + Quebec) holds most of the population."
+    },
+    {
+      "id": "bk-052",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Where do more than half of Canadians live?",
+      "options": [
+        "Southern Quebec and Ontario",
+        "The Prairies",
+        "British Columbia",
+        "The North"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Southern Quebec and Ontario.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 42
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Most Canadians live in the south, near the U.S. border."
+    },
+    {
+      "id": "bk-053",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Where are the Canadian Rockies?",
+      "options": [
+        "Along the border between Alberta and British Columbia",
+        "Between Ontario and Quebec",
+        "In the Atlantic region",
+        "In the North"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Along the border between Alberta and British Columbia.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 50
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Lake Louise and Banff in the Rockies draw visitors worldwide."
+    },
+    {
+      "id": "bk-054",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Where are the Great Lakes?",
+      "options": [
+        "Along the border between Ontario and the United States",
+        "In northern Quebec",
+        "In the Prairies",
+        "In British Columbia"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Along the border between Ontario and the United States.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 48
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Lake Superior is the largest freshwater lake in the world."
+    },
+    {
+      "id": "bk-055",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "What are the Prairie provinces?",
+      "options": [
+        "Manitoba, Saskatchewan and Alberta",
+        "Ontario, Quebec and Manitoba",
+        "Alberta, British Columbia and Yukon",
+        "New Brunswick, Nova Scotia and PEI"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Manitoba, Saskatchewan and Alberta.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 48
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "They are known for farmland and energy resources."
+    },
+    {
+      "id": "bk-056",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Name a major river in Quebec.",
+      "options": [
+        "The St. Lawrence River",
+        "The Fraser River",
+        "The Mackenzie River",
+        "The Red River"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The St. Lawrence River.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 47
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "The St. Lawrence is Canada's most important commercial waterway."
+    },
+    {
+      "id": "bk-057",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "On what date did Nunavut become a territory?",
+      "options": [
+        "April 1, 1999",
+        "July 1, 1949",
+        "September 1, 1905",
+        "April 17, 1982"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is April 1, 1999.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 46
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Nunavut means 'our land' in Inuktitut."
+    },
+    {
+      "id": "bk-058",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "What are the three main types of industry in Canada?",
+      "options": [
+        "Natural resource, manufacturing and service",
+        "Farming, fishing and mining",
+        "Banking, retail and tourism",
+        "Oil, gas and forestry"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Natural resource, manufacturing and service.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Most Canadians today work in the service industry."
+    },
+    {
+      "id": "bk-059",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "In which industry do most Canadians work?",
+      "options": [
+        "The service industry",
+        "Manufacturing",
+        "Natural resources",
+        "Agriculture"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The service industry.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 44
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Over 70% of working Canadians have service-sector jobs."
+    },
+    {
+      "id": "bk-060",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which region is the industrial and manufacturing heartland of Canada?",
+      "options": [
+        "Central Canada (Ontario and Quebec)",
+        "The Prairie provinces",
+        "The West Coast",
+        "The Atlantic region"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Central Canada (Ontario and Quebec).",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 47
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Central Canada also holds most of the country's people."
+    },
+    {
+      "id": "bk-061",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which region is known for fertile farmland and valuable energy resources?",
+      "options": [
+        "The Prairie provinces",
+        "Central Canada",
+        "The Atlantic region",
+        "The North"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The Prairie provinces.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 49
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Manitoba, Saskatchewan and Alberta lead in grain and energy."
+    },
+    {
+      "id": "bk-062",
+      "category": "government",
+      "type": "multipleChoice",
+      "prompt": "Who is the King's representative in Canada?",
+      "options": [
+        "The Governor General",
+        "The Prime Minister",
+        "The Lieutenant Governor",
+        "The Speaker of the House"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The Governor General.",
+      "source": {
+        "chapter": "How Canadians Govern Themselves",
+        "pdfPage": 28
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "In a province it's the Lieutenant Governor; in a territory, the Commissioner."
+    },
+    {
+      "id": "bk-063",
+      "category": "government",
+      "type": "multipleChoice",
+      "prompt": "What do you call the King's representative in a province?",
+      "options": [
+        "The Lieutenant Governor",
+        "The Governor General",
+        "The Premier",
+        "The Mayor"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The Lieutenant Governor.",
+      "source": {
+        "chapter": "How Canadians Govern Themselves",
+        "pdfPage": 28
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "The Governor General represents the King for all of Canada."
+    },
+    {
+      "id": "bk-064",
+      "category": "government",
+      "type": "multipleChoice",
+      "prompt": "What is Canada's system of government called?",
+      "options": [
+        "Parliamentary government",
+        "A republic",
+        "A direct democracy",
+        "A one-party state"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Parliamentary government.",
+      "source": {
+        "chapter": "How Canadians Govern Themselves",
+        "pdfPage": 28
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "We elect representatives to Parliament, who form the government."
+    },
+    {
+      "id": "bk-065",
+      "category": "government",
+      "type": "multipleChoice",
+      "prompt": "What are three features of Canada's system of government?",
+      "options": [
+        "A federal state, a parliamentary democracy and a constitutional monarchy",
+        "A republic, a democracy and a federation",
+        "A monarchy, a colony and a dominion",
+        "A union, a state and a province"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is A federal state, a parliamentary democracy and a constitutional monarchy.",
+      "source": {
+        "chapter": "How Canadians Govern Themselves",
+        "pdfPage": 28
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Mnemonic: Fed-Par-Con."
+    },
+    {
+      "id": "bk-066",
+      "category": "government",
+      "type": "multipleChoice",
+      "prompt": "What are the three parts of Parliament?",
+      "options": [
+        "The King, the House of Commons and the Senate",
+        "Executive, legislative and judicial",
+        "Federal, provincial and municipal",
+        "The PM, the Cabinet and the courts"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The King, the House of Commons and the Senate.",
+      "source": {
+        "chapter": "How Canadians Govern Themselves",
+        "pdfPage": 28
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Don't confuse the three PARTS of Parliament with the three BRANCHES of government."
+    },
+    {
+      "id": "bk-067",
+      "category": "government",
+      "type": "multipleChoice",
+      "prompt": "What do you call a law before it is passed?",
+      "options": [
+        "A bill",
+        "An act",
+        "A motion",
+        "A statute"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is A bill.",
+      "source": {
+        "chapter": "How Canadians Govern Themselves",
+        "pdfPage": 28
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "A bill becomes an Act once it is passed and given Royal Assent."
+    },
+    {
+      "id": "bk-068",
+      "category": "government",
+      "type": "multipleChoice",
+      "prompt": "How does a bill become law?",
+      "options": [
+        "It is passed by the House of Commons and the Senate, then given Royal Assent by the Governor General",
+        "The Prime Minister signs it",
+        "The Supreme Court approves it",
+        "Voters approve it in a referendum"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is It is passed by the House of Commons and the Senate, then given Royal Assent by the Governor General.",
+      "source": {
+        "chapter": "How Canadians Govern Themselves",
+        "pdfPage": 28
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Both chambers must approve it before Royal Assent."
+    },
+    {
+      "id": "bk-069",
+      "category": "government",
+      "type": "multipleChoice",
+      "prompt": "What are the three levels of government in Canada?",
+      "options": [
+        "Federal, provincial/territorial and municipal",
+        "Executive, legislative and judicial",
+        "King, Senate and Commons",
+        "Local, regional and national"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Federal, provincial/territorial and municipal.",
+      "source": {
+        "chapter": "How Canadians Govern Themselves",
+        "pdfPage": 28
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Each level has its own areas of responsibility."
+    },
+    {
+      "id": "bk-070",
+      "category": "government",
+      "type": "multipleChoice",
+      "prompt": "Name two responsibilities of the federal government.",
+      "options": [
+        "National defence and foreign policy",
+        "Education and health care",
+        "Garbage and snow removal",
+        "Fire fighting and policing"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is National defence and foreign policy.",
+      "source": {
+        "chapter": "How Canadians Govern Themselves",
+        "pdfPage": 28
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Federal areas also include citizenship and currency."
+    },
+    {
+      "id": "bk-071",
+      "category": "government",
+      "type": "multipleChoice",
+      "prompt": "Name two responsibilities of provincial/territorial governments.",
+      "options": [
+        "Education and health care",
+        "National defence and currency",
+        "Citizenship and foreign policy",
+        "Snow removal and recycling"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Education and health care.",
+      "source": {
+        "chapter": "How Canadians Govern Themselves",
+        "pdfPage": 28
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Provinces also look after highways and natural resources."
+    },
+    {
+      "id": "bk-072",
+      "category": "government",
+      "type": "multipleChoice",
+      "prompt": "Name two responsibilities of municipal (local) governments.",
+      "options": [
+        "Policing, fire fighting, snow removal and recycling",
+        "National defence and foreign policy",
+        "Citizenship and currency",
+        "Education and health care"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Policing, fire fighting, snow removal and recycling.",
+      "source": {
+        "chapter": "How Canadians Govern Themselves",
+        "pdfPage": 28
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Municipalities handle services that affect the local community."
+    },
+    {
+      "id": "bk-073",
+      "category": "elections",
+      "type": "multipleChoice",
+      "prompt": "What three requirements must you meet to vote in a federal election?",
+      "options": [
+        "Be a Canadian citizen, at least 18 years old, and on the voters list",
+        "Be a permanent resident, 16, and a taxpayer",
+        "Be 18, employed and a homeowner",
+        "Be a citizen, 21 and born in Canada"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Be a Canadian citizen, at least 18 years old, and on the voters list.",
+      "source": {
+        "chapter": "Federal Elections",
+        "pdfPage": 30
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Mnemonic: C-18-L (Citizen, 18, List)."
+    },
+    {
+      "id": "bk-074",
+      "category": "elections",
+      "type": "multipleChoice",
+      "prompt": "What is written on a federal election ballot?",
+      "options": [
+        "The names of the candidates in your electoral district, in alphabetical order",
+        "Only the names of the parties",
+        "The Prime Minister's name",
+        "A list of policies"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The names of the candidates in your electoral district, in alphabetical order.",
+      "source": {
+        "chapter": "Federal Elections",
+        "pdfPage": 30
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "You vote for a local candidate, not directly for a party or PM."
+    },
+    {
+      "id": "bk-075",
+      "category": "elections",
+      "type": "multipleChoice",
+      "prompt": "How is a government formed after a federal election?",
+      "options": [
+        "The party with the most elected representatives becomes the party in power",
+        "The party with the most total votes wins",
+        "The Prime Minister chooses the winner",
+        "The Senate decides"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The party with the most elected representatives becomes the party in power.",
+      "source": {
+        "chapter": "Federal Elections",
+        "pdfPage": 30
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Its leader becomes the Prime Minister."
+    },
+    {
+      "id": "bk-076",
+      "category": "elections",
+      "type": "multipleChoice",
+      "prompt": "How is the Prime Minister chosen?",
+      "options": [
+        "He or she is the leader of the party with the most elected Members of Parliament",
+        "Elected directly by all voters",
+        "Appointed by the King",
+        "Chosen by the Senate"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is He or she is the leader of the party with the most elected Members of Parliament.",
+      "source": {
+        "chapter": "Federal Elections",
+        "pdfPage": 30
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "You don't vote for the PM directly — you vote for your local MP."
+    },
+    {
+      "id": "bk-077",
+      "category": "elections",
+      "type": "multipleChoice",
+      "prompt": "When must a federal election be held?",
+      "options": [
+        "On the third Monday of October, four years after the last election (the PM may call one sooner)",
+        "Every two years",
+        "Every six years",
+        "Whenever the King decides"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is On the third Monday of October, four years after the last election (the PM may call one sooner).",
+      "source": {
+        "chapter": "Federal Elections",
+        "pdfPage": 30
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "The Prime Minister may ask the Governor General to call an earlier election."
+    },
+    {
+      "id": "bk-078",
+      "category": "elections",
+      "type": "multipleChoice",
+      "prompt": "What is the role of the opposition parties?",
+      "options": [
+        "To oppose or try to improve government proposals",
+        "To run the government",
+        "To appoint the Senate",
+        "To call elections"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is To oppose or try to improve government proposals.",
+      "source": {
+        "chapter": "Federal Elections",
+        "pdfPage": 30
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "The party with the second-most seats is the Official Opposition."
+    },
+    {
+      "id": "bk-079",
+      "category": "elections",
+      "type": "multipleChoice",
+      "prompt": "What is a voter information card?",
+      "options": [
+        "It confirms you are on the voters list and tells you when and where to vote",
+        "A ballot",
+        "A passport",
+        "A party membership card"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is It confirms you are on the voters list and tells you when and where to vote.",
+      "source": {
+        "chapter": "Federal Elections",
+        "pdfPage": 30
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "If you don't receive one, contact Elections Canada."
+    },
+    {
+      "id": "bk-080",
+      "category": "elections",
+      "type": "multipleChoice",
+      "prompt": "Who can run as a candidate in a federal election?",
+      "options": [
+        "Any Canadian citizen who is at least 18 years old",
+        "Only members of a political party",
+        "Only people born in Canada",
+        "Anyone over 16"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Any Canadian citizen who is at least 18 years old.",
+      "source": {
+        "chapter": "Federal Elections",
+        "pdfPage": 30
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Candidates run to become the MP for an electoral district."
+    },
+    {
+      "id": "bk-081",
+      "category": "elections",
+      "type": "multipleChoice",
+      "prompt": "Whom do Canadians vote for in a federal election?",
+      "options": [
+        "A Member of Parliament for their electoral district",
+        "The Prime Minister directly",
+        "The Governor General",
+        "A Senator"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is A Member of Parliament for their electoral district.",
+      "source": {
+        "chapter": "Federal Elections",
+        "pdfPage": 30
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "The candidate with the most votes becomes the MP for that district."
+    },
+    {
+      "id": "bk-082",
+      "category": "elections",
+      "type": "multipleChoice",
+      "prompt": "What do political parties do?",
+      "options": [
+        "They share ideas about government and develop a platform of plans",
+        "They run the courts",
+        "They appoint judges",
+        "They collect taxes"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is They share ideas about government and develop a platform of plans.",
+      "source": {
+        "chapter": "Federal Elections",
+        "pdfPage": 30
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "If a party wins the most seats, it forms the government and carries out its platform."
+    },
+    {
+      "id": "bk-083",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "What is the significance of the discovery of insulin?",
+      "options": [
+        "It treats diabetes and has saved millions of lives",
+        "It cured polio",
+        "It powered the first pacemaker",
+        "It ended a famine"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is It treats diabetes and has saved millions of lives.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 26
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Sir Frederick Banting and Charles Best discovered it in Toronto in 1922."
+    },
+    {
+      "id": "bk-084",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "What was the 'Underground Railroad'?",
+      "options": [
+        "A network that helped enslaved people escape to freedom in Canada",
+        "Canada's first subway",
+        "An early railway company",
+        "A wartime supply route"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is A network that helped enslaved people escape to freedom in Canada.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 18
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Thousands of refugees reached safety in British North America before the U.S. Civil War."
+    },
+    {
+      "id": "bk-085",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "Who is considered the 'Father of Manitoba'?",
+      "options": [
+        "Louis Riel",
+        "Sir John A. Macdonald",
+        "Sir Sam Steele",
+        "Sir Arthur Currie"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Louis Riel.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 20
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "The Métis leader led resistance that brought Manitoba into Confederation in 1870."
+    },
+    {
+      "id": "bk-086",
+      "category": "history",
+      "type": "multipleChoice",
+      "prompt": "Who was the first French-Canadian Prime Minister?",
+      "options": [
+        "Sir Wilfrid Laurier",
+        "Sir John A. Macdonald",
+        "Sir Louis-Hippolyte La Fontaine",
+        "Sir George-Étienne Cartier"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Sir Wilfrid Laurier.",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 18
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "His portrait appears on the $5 bill."
+    },
+    {
+      "id": "bk-087",
+      "category": "justice",
+      "type": "multipleChoice",
+      "prompt": "What is the highest court in Canada?",
+      "options": [
+        "The Supreme Court of Canada",
+        "The Federal Court",
+        "The House of Commons",
+        "The Court of Appeal"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The Supreme Court of Canada.",
+      "source": {
+        "chapter": "The Justice System",
+        "pdfPage": 36
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "It has the final word on questions of law."
+    },
+    {
+      "id": "bk-088",
+      "category": "justice",
+      "type": "multipleChoice",
+      "prompt": "What does the 'presumption of innocence' mean?",
+      "options": [
+        "You are considered innocent until proven guilty",
+        "You must prove you are innocent",
+        "The police decide guilt",
+        "Everyone is assumed guilty"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is You are considered innocent until proven guilty.",
+      "source": {
+        "chapter": "The Justice System",
+        "pdfPage": 36
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "It is a cornerstone of Canada's justice system."
+    },
+    {
+      "id": "bk-089",
+      "category": "government",
+      "type": "multipleChoice",
+      "prompt": "Until what age may a Senator serve?",
+      "options": [
+        "Age 75",
+        "Age 65",
+        "Age 70",
+        "There is no age limit"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Age 75.",
+      "source": {
+        "chapter": "How Canadians Govern Themselves",
+        "pdfPage": 28
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Senators are appointed by the Governor General on the PM's advice."
+    },
+    {
+      "id": "bk-090",
+      "category": "symbols",
+      "type": "multipleChoice",
+      "prompt": "What is Canada's national summer sport?",
+      "options": [
+        "Lacrosse",
+        "Hockey",
+        "Soccer",
+        "Baseball"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Lacrosse.",
+      "source": {
+        "chapter": "Canadian Symbols",
+        "pdfPage": 40
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Hockey is the national WINTER sport; lacrosse is the national SUMMER sport."
+    },
+    {
+      "id": "bk-091",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which is the busiest and largest port in Canada?",
+      "options": [
+        "Vancouver",
+        "Halifax",
+        "Montreal",
+        "Toronto"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Vancouver.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 49
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Vancouver is Canada's gateway to the Asia-Pacific."
+    },
+    {
+      "id": "bk-092",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which province has its own half-hour time zone?",
+      "options": [
+        "Newfoundland and Labrador",
+        "Nova Scotia",
+        "Prince Edward Island",
+        "Manitoba"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Newfoundland and Labrador.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 46
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Newfoundland time is 30 minutes ahead of Atlantic time."
+    },
+    {
+      "id": "bk-093",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Where does Canada rank among the world's largest countries by area?",
+      "options": [
+        "Second largest",
+        "Largest",
+        "Third largest",
+        "Fifth largest"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Second largest.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 42
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "official"
+      ],
+      "context": "Only Russia is larger. Canada's motto is 'A Mari usque ad Mare' — from sea to sea."
+    },
+    {
+      "id": "prov-00",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which industries are most important to Ontario's economy?",
+      "options": [
+        "Manufacturing and financial services",
+        "Oil and natural gas",
+        "Fishing and forestry",
+        "Grain and potash"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Manufacturing and financial services.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 47
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "province",
+        "official"
+      ],
+      "context": "Ontario is Canada's most populous province and its manufacturing heartland; Toronto is the financial capital.",
+      "provinceTag": "on"
+    },
+    {
+      "id": "prov-01",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "In which region of Canada is Ontario?",
+      "options": [
+        "Central Canada",
+        "The Atlantic region",
+        "The Prairie provinces",
+        "The West Coast"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Central Canada.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 47
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "province",
+        "official"
+      ],
+      "context": "Central Canada (Ontario and Quebec) is home to more than half of all Canadians.",
+      "provinceTag": "on"
+    },
+    {
+      "id": "prov-02",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which industries is Quebec a leading producer of?",
+      "options": [
+        "Hydro-electricity, pulp and paper, and mining",
+        "Oil and natural gas",
+        "Wheat and potash",
+        "Automobiles and steel"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Hydro-electricity, pulp and paper, and mining.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 47
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "province",
+        "official"
+      ],
+      "context": "Quebec's many rivers make it Canada's largest producer of hydro-electric power.",
+      "provinceTag": "qc"
+    },
+    {
+      "id": "prov-03",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "In which region of Canada is Quebec?",
+      "options": [
+        "Central Canada",
+        "The Atlantic region",
+        "The Prairie provinces",
+        "The North"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Central Canada.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 47
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "province",
+        "official"
+      ],
+      "context": "Most Quebecers speak French as their first language.",
+      "provinceTag": "qc"
+    },
+    {
+      "id": "prov-04",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which industries are most important to British Columbia?",
+      "options": [
+        "Forestry, fishing and mining",
+        "Oil, wheat and cattle",
+        "Automobiles and steel",
+        "Coal and shipbuilding"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Forestry, fishing and mining.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 49
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "province",
+        "official"
+      ],
+      "context": "Vancouver is Canada's busiest port and its Pacific gateway to Asia.",
+      "provinceTag": "bc"
+    },
+    {
+      "id": "prov-05",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "In which region of Canada is British Columbia?",
+      "options": [
+        "The West Coast",
+        "The Prairie provinces",
+        "Central Canada",
+        "The Atlantic region"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The West Coast.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 49
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "province",
+        "official"
+      ],
+      "context": "B.C. lies between the Pacific Ocean and the Rocky Mountains.",
+      "provinceTag": "bc"
+    },
+    {
+      "id": "prov-06",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "What is Alberta best known for producing?",
+      "options": [
+        "Oil and gas",
+        "Pulp and paper",
+        "Fishing",
+        "Automobiles"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Oil and gas.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 49
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "province",
+        "official"
+      ],
+      "context": "Alberta has the oil sands and is also a major producer of beef and wheat.",
+      "provinceTag": "ab"
+    },
+    {
+      "id": "prov-07",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "In which region of Canada is Alberta?",
+      "options": [
+        "The Prairie provinces",
+        "The West Coast",
+        "Central Canada",
+        "The North"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The Prairie provinces.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 49
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "province",
+        "official"
+      ],
+      "context": "The Prairie provinces are Manitoba, Saskatchewan and Alberta.",
+      "provinceTag": "ab"
+    },
+    {
+      "id": "prov-08",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which industries are important to Manitoba?",
+      "options": [
+        "Agriculture, mining and hydro-electric power",
+        "Oil sands",
+        "Shipbuilding",
+        "Automobile manufacturing"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Agriculture, mining and hydro-electric power.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 49
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "province",
+        "official"
+      ],
+      "context": "Winnipeg is a major grain and transportation hub. Manitoba has a large Indigenous and Métis population.",
+      "provinceTag": "mb"
+    },
+    {
+      "id": "prov-09",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "In which region of Canada is Manitoba?",
+      "options": [
+        "The Prairie provinces",
+        "The Atlantic region",
+        "The West Coast",
+        "The North"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The Prairie provinces.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 49
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "province",
+        "official"
+      ],
+      "context": "Manitoba is the easternmost of the three Prairie provinces.",
+      "provinceTag": "mb"
+    },
+    {
+      "id": "prov-10",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "What is Saskatchewan known for producing?",
+      "options": [
+        "Grain, oilseeds, potash and uranium",
+        "Forestry and fishing",
+        "Automobiles",
+        "Hydro-electricity"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Grain, oilseeds, potash and uranium.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 49
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "province",
+        "official"
+      ],
+      "context": "Saskatchewan is sometimes called the 'breadbasket of the world'.",
+      "provinceTag": "sk"
+    },
+    {
+      "id": "prov-11",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "In which region of Canada is Saskatchewan?",
+      "options": [
+        "The Prairie provinces",
+        "The West Coast",
+        "Central Canada",
+        "The Atlantic region"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The Prairie provinces.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 49
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "province",
+        "official"
+      ],
+      "context": "Its capital is Regina; Saskatoon is the largest city.",
+      "provinceTag": "sk"
+    },
+    {
+      "id": "prov-12",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which industries are important to Nova Scotia?",
+      "options": [
+        "Fishing, shipbuilding and tourism",
+        "Oil sands and wheat",
+        "Automobile manufacturing",
+        "Uranium mining"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Fishing, shipbuilding and tourism.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 46
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "province",
+        "official"
+      ],
+      "context": "Halifax has one of the world's largest natural harbours.",
+      "provinceTag": "ns"
+    },
+    {
+      "id": "prov-13",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "In which region of Canada is Nova Scotia?",
+      "options": [
+        "The Atlantic region",
+        "Central Canada",
+        "The Prairie provinces",
+        "The West Coast"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The Atlantic region.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 46
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "province",
+        "official"
+      ],
+      "context": "The Atlantic provinces are Newfoundland & Labrador, PEI, Nova Scotia and New Brunswick.",
+      "provinceTag": "ns"
+    },
+    {
+      "id": "prov-14",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which industries are important to New Brunswick?",
+      "options": [
+        "Forestry, fishing and mining",
+        "Oil sands",
+        "Automobile manufacturing",
+        "Wheat and potash"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Forestry, fishing and mining.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 46
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "province",
+        "official"
+      ],
+      "context": "New Brunswick is Canada's only officially bilingual province.",
+      "provinceTag": "nb"
+    },
+    {
+      "id": "prov-15",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "In which region of Canada is New Brunswick?",
+      "options": [
+        "The Atlantic region",
+        "Central Canada",
+        "The Prairie provinces",
+        "The North"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The Atlantic region.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 46
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "province",
+        "official"
+      ],
+      "context": "It shares a border with the U.S. state of Maine.",
+      "provinceTag": "nb"
+    },
+    {
+      "id": "prov-16",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which industries are important to Newfoundland and Labrador?",
+      "options": [
+        "Fishing, oil and mining",
+        "Wheat and cattle",
+        "Automobile manufacturing",
+        "Pulp and paper only"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Fishing, oil and mining.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 46
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "province",
+        "official"
+      ],
+      "context": "It was the last province to join Canada (1949) and has its own half-hour time zone.",
+      "provinceTag": "nl"
+    },
+    {
+      "id": "prov-17",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "In which region of Canada is Newfoundland and Labrador?",
+      "options": [
+        "The Atlantic region",
+        "Central Canada",
+        "The North",
+        "The West Coast"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The Atlantic region.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 46
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "province",
+        "official"
+      ],
+      "context": "St. John's is the most easterly city in North America.",
+      "provinceTag": "nl"
+    },
+    {
+      "id": "prov-18",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "Which industries are important to Prince Edward Island?",
+      "options": [
+        "Farming (potatoes), fishing and tourism",
+        "Oil and gas",
+        "Automobile manufacturing",
+        "Uranium mining"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Farming (potatoes), fishing and tourism.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 46
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "province",
+        "official"
+      ],
+      "context": "PEI is Canada's smallest province and the 'birthplace of Confederation' (Charlottetown, 1864).",
+      "provinceTag": "pei"
+    },
+    {
+      "id": "prov-19",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "In which region of Canada is Prince Edward Island?",
+      "options": [
+        "The Atlantic region",
+        "Central Canada",
+        "The Prairie provinces",
+        "The West Coast"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The Atlantic region.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 46
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "province",
+        "official"
+      ],
+      "context": "The Confederation Bridge links PEI to the mainland.",
+      "provinceTag": "pei"
+    },
+    {
+      "id": "prov-20",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "What is the Yukon especially known for?",
+      "options": [
+        "Gold mining (the Klondike Gold Rush)",
+        "Oil sands",
+        "Wheat farming",
+        "Shipbuilding"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Gold mining (the Klondike Gold Rush).",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 50
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "province",
+        "official"
+      ],
+      "context": "Mount Logan, Canada's highest peak, is in the Yukon. The King's representative here is the Commissioner.",
+      "provinceTag": "yt"
+    },
+    {
+      "id": "prov-21",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "In which region of Canada is the Yukon?",
+      "options": [
+        "The North",
+        "The West Coast",
+        "The Prairie provinces",
+        "The Atlantic region"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The North.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 50
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "province",
+        "official"
+      ],
+      "context": "The three territories — Yukon, NWT and Nunavut — make up the North.",
+      "provinceTag": "yt"
+    },
+    {
+      "id": "prov-22",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "What are key industries in the Northwest Territories?",
+      "options": [
+        "Mining (diamonds), oil and gas",
+        "Wheat farming",
+        "Automobile manufacturing",
+        "Shipbuilding"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Mining (diamonds), oil and gas.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 50
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "province",
+        "official"
+      ],
+      "context": "The NWT is a leading diamond producer. The King's representative here is the Commissioner.",
+      "provinceTag": "nt"
+    },
+    {
+      "id": "prov-23",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "In which region of Canada are the Northwest Territories?",
+      "options": [
+        "The North",
+        "The Prairie provinces",
+        "Central Canada",
+        "The West Coast"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The North.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 50
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "province",
+        "official"
+      ],
+      "context": "Yellowknife is the capital.",
+      "provinceTag": "nt"
+    },
+    {
+      "id": "prov-24",
+      "category": "whoWeAre",
+      "type": "multipleChoice",
+      "prompt": "What is true of Nunavut?",
+      "options": [
+        "Most of its people are Inuit, and it was created in 1999",
+        "It is a province",
+        "It is Canada's most populous region",
+        "It borders the United States"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is Most of its people are Inuit, and it was created in 1999.",
+      "source": {
+        "chapter": "Who We Are",
+        "pdfPage": 46
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "province",
+        "official"
+      ],
+      "context": "Nunavut means 'our land' in Inuktitut; its capital is Iqaluit.",
+      "provinceTag": "nu"
+    },
+    {
+      "id": "prov-25",
+      "category": "economyRegions",
+      "type": "multipleChoice",
+      "prompt": "In which region of Canada is Nunavut?",
+      "options": [
+        "The North",
+        "The Atlantic region",
+        "The Prairie provinces",
+        "Central Canada"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is The North.",
+      "source": {
+        "chapter": "Economy & Regions",
+        "pdfPage": 46
+      },
+      "difficulty": "medium",
+      "isTimeSensitive": false,
+      "tags": [
+        "province",
+        "official"
+      ],
+      "context": "Nunavut covers a vast area of the Arctic.",
+      "provinceTag": "nu"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc-capital-on",
+      "category": "economyRegions",
+      "front": "Capital of Ontario?",
+      "back": "Toronto (Canada's capital is Ottawa)",
+      "source": {
+        "chapter": "Economy & Regions",
+        "inAppSectionID": "economy-regions",
+        "pdfPage": 44
+      },
+      "context": "Don't confuse: Toronto is Ontario's capital and Canada's largest city, but Ottawa is the capital of CANADA."
+    },
+    {
+      "id": "fc-freedoms",
+      "category": "rightsResponsibilities",
+      "front": "Name the 4 fundamental freedoms.",
+      "back": "Conscience & religion; thought/belief/opinion/expression (incl. press); peaceful assembly; association.",
+      "source": {
+        "chapter": "Rights & Responsibilities",
+        "pdfPage": 8
+      },
+      "context": "Keep in mind: equality rights and mobility rights are separate Charter rights — not among the four fundamental freedoms."
+    },
+    {
+      "id": "fc-confederation",
+      "category": "history",
+      "front": "When was Confederation?",
+      "back": "July 1, 1867 (British North America Act).",
+      "source": {
+        "chapter": "Canada's History",
+        "pdfPage": 18
+      },
+      "context": "Good to know: July 1 is celebrated as Canada Day; Sir John A. Macdonald was the first Prime Minister."
+    },
+    {
+      "id": "fc-anthem",
+      "category": "symbols",
+      "front": "National vs. royal anthem?",
+      "back": "National: O Canada (1980). Royal: God Save the King.",
+      "source": {
+        "chapter": "Canadian Symbols",
+        "pdfPage": 38
+      },
+      "context": "Don't confuse the national anthem (O Canada, 1980) with the royal anthem (God Save the King). The English and French versions of O Canada have different words."
+    }
+  ],
+  "decks": [
+    {
+      "id": "deck-last-10-minutes",
+      "title": "Last 10 Minutes",
+      "subtitle": "Ultra-quick final review",
+      "systemImage": "timer",
+      "kind": "curated",
+      "cardIDs": [
+        "fc-confederation",
+        "fc-freedoms",
+        "fc-anthem",
+        "fc-capital-on"
+      ]
+    },
+    {
+      "id": "deck-from-mistakes",
+      "title": "From My Mistakes",
+      "subtitle": "Cards built from questions you missed",
+      "systemImage": "arrow.uturn.backward",
+      "kind": "smart",
+      "filter": "mistakes"
+    },
+    {
+      "id": "deck-due-today",
+      "title": "Due Today",
+      "subtitle": "Spaced-repetition reviews",
+      "systemImage": "calendar.badge.clock",
+      "kind": "smart",
+      "filter": "due"
+    }
+  ]
+}
